@@ -71,6 +71,22 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Prime Sieve & Factor Lab",
     component: dynamic(() => import("./PrimeSieve"), { ssr: false, loading: Loading }),
   },
+  "factor-lab": {
+    name: "Factor Lab",
+    component: dynamic(() => import("./FactorLab"), { ssr: false, loading: Loading }),
+  },
+  "projectile-launch": {
+    name: "Projectile Launch Challenge",
+    component: dynamic(() => import("./ProjectileLaunch"), { ssr: false, loading: Loading }),
+  },
+  "quadratic-optimizer": {
+    name: "Quadratic Optimizer",
+    component: dynamic(() => import("./QuadraticOptimizer"), { ssr: false, loading: Loading }),
+  },
+  "triangle-lab": {
+    name: "Triangle Lab",
+    component: dynamic(() => import("./TriangleLab"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

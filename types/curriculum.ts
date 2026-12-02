@@ -93,6 +93,10 @@ export type WidgetId =
   | "can-design-studio"
   | "tv-size-checker"
   | "prime-sieve"
+  | "factor-lab"
+  | "projectile-launch"
+  | "quadratic-optimizer"
+  | "triangle-lab"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -121,6 +125,10 @@ export interface WidgetConfigMap {
   "can-design-studio": { volume?: number }
   "tv-size-checker": { diagonal?: number; cabinetWidthCm?: number; cabinetHeightCm?: number }
   "prime-sieve": { startTab?: "sieve" | "goldbach" | "gcf" }
+  "factor-lab": { startTab?: "expand" | "lockpick" | "square" }
+  "projectile-launch": { speed?: number; angle?: number; height?: number }
+  "quadratic-optimizer": { startTab?: "tickets" | "fence" }
+  "triangle-lab": { startTab?: "shadow" | "ssa" | "sine" | "cosine" }
 }
 
 export type WidgetTryItOut = {

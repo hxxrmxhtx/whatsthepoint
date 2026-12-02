@@ -1,7 +1,20 @@
 import type { Course } from "../../types/curriculum"
 import { mpm2dUnit1Topics } from "../topics/mpm2d/unit-1-linear-systems"
 import { mpm2dUnit2Topics } from "../topics/mpm2d/unit-2-analytic-geometry"
+import { mpm2dUnit3Topics } from "../topics/mpm2d/unit-3-quadratic-algebra"
+import { mpm2dUnit4Topics } from "../topics/mpm2d/unit-4-quadratic-relations"
 import { mpm2dUnit5Topics } from "../topics/mpm2d/unit-5-trigonometry"
+import { mpm2dEnrichedTopics } from "../topics/mpm2d/enriched"
+
+/** Unit 5 in teaching order: similarity and congruence first, then right-triangle trig, then oblique triangles. */
+const UNIT5_ORDER = [
+  "mpm2d-similar-triangles",
+  "mpm2d-congruent-triangles-proofs",
+  "mpm2d-primary-trig-ratios-elevation",
+  "mpm2d-sine-cosine-law",
+  "mpm2d-trig-applications-surveying-navigation",
+]
+const unit5 = [...mpm2dUnit5Topics].sort((a, b) => UNIT5_ORDER.indexOf(a.id) - UNIT5_ORDER.indexOf(b.id))
 
 export const mpm2d: Course = {
   id: "mpm2d",
@@ -54,7 +67,7 @@ export const mpm2d: Course = {
         "Simplifying algebraic expressions, intro to rational expressions",
         "Solving quadratic equations by factoring",
       ],
-      topics: [],
+      topics: mpm2dUnit3Topics,
     },
     {
       id: "mpm2d-u4",
@@ -71,7 +84,7 @@ export const mpm2d: Course = {
         "Modelling: projectile motion, area/optimization, revenue problems",
         "Finding intersections of line and parabola",
       ],
-      topics: [],
+      topics: mpm2dUnit4Topics,
     },
     {
       id: "mpm2d-u5",
@@ -87,7 +100,7 @@ export const mpm2d: Course = {
         "Sine law and cosine law for acute triangles",
         "Applications: surveying, navigation, engineering problems",
       ],
-      topics: mpm2dUnit5Topics,
+      topics: unit5,
     },
     {
       id: "mpm2d-enriched",
@@ -103,7 +116,7 @@ export const mpm2d: Course = {
         "Euclid-style contest problems (CEMC Fryer/Galois), inequality basics (AM-GM)",
         "Introduction to sequences, binomial expansions up to power 3–4, simple function notation",
       ],
-      topics: [],
+      topics: mpm2dEnrichedTopics,
     },
   ],
 }

@@ -21,16 +21,18 @@ Every ✅ topic passes the build-time quality gate (`lib/validate.ts`): 3–4 ho
 
 New widgets in Batch A (7): Poll-Rigging Lab, Chart Truth Lab (reusable for MDM4U misleading-graph topic), Mean vs Median Lab, Loaded-Die Inspector, Soda-Can Design Studio, TV Size Mythbuster, Prime Sieve & Factor Lab.
 
-## MPM2D — Grade 10 (11 topics)
+## MPM2D — Grade 10 (29 topics) ✅ Phase 2 Batch B complete
 
 | Unit | Status | Topic Boxes |
 |---|---|---|
 | **1 · Linear Systems** | ✅ 4/4 | Equations of Lines: 3 Forms (Desmos) · Solving Linear Systems *(migrated)* (Desmos) · Special Cases: Parallel & Coincident (Desmos) · Systems in Context: Break-Even, Mixtures & Motion (Break-Even Simulator) |
-| **2 · Analytic Geometry** | ✅ 6/6 | Distance Between Two Points *(migrated)* (Battleship · Sonar) · Midpoint (Battleship · Spotters) · Parallel & Perpendicular Slopes (Desmos, 1:1 axes) · Verifying Properties of Shapes (GeoGebra) · Equations of Circles *(migrated)* (Desmos, 1:1 axes) · Medians, Altitudes & Perpendicular Bisectors (Desmos, draggable triangle) |
-| 3 · Quadratic Algebra | ⬜ 0/4 | — |
-| 4 · Quadratic Relations | ⬜ 0/7 | (legacy: Quadratics & Revenue Optimization) |
-| **5 · Trigonometry** | 🟡 2/6 | Primary Trig Ratios & Angles of Elevation (Clinometer) · (legacy: Sine & Cosine Laws → next) |
-| Enriched | ⬜ 0/6 | (legacy: Circle Geometry Theorems) |
+| **2 · Analytic Geometry** | ✅ 6/6 | Distance Between Two Points *(migrated)* (Battleship · Sonar) · Midpoint (Battleship · Spotters) · Parallel & Perpendicular Slopes (Desmos, 1:1 axes) · Verifying Properties of Shapes (GeoGebra) · Equations of Circles *(migrated)* (Desmos, 1:1 axes) · Medians, Altitudes & Perpendicular Bisectors (Desmos) |
+| **3 · Quadratic Algebra** | ✅ 4/4 | Expanding & Special Products (**Factor Lab · Expander**) · Factoring Quadratics (**Factor Lab · Lockpick**) · Intro to Rational Expressions (Desmos hole finder) · Solving by Factoring (Desmos zero-product) |
+| **4 · Quadratic Relations** | ✅ 7/7 | Key Features *(migrated: Quadratics & Revenue)* (**Projectile Launch Challenge**) · Standard, Vertex & Factored Forms (Desmos three-lens) · Transformations of y = x² (Desmos target threading) · Completing the Square (**Factor Lab · Tiles**) · Quadratic Formula & Discriminant (Desmos radar) · Modelling & Optimization (**Quadratic Optimizer**) · Line–Parabola Intersections (Desmos laser vs shield) |
+| **5 · Trigonometry** | ✅ 6/6 | Similar Triangles (**Triangle Lab · Shadows**) · Congruent Triangles & Proofs (**Triangle Lab · SSA swing**) · Primary Trig Ratios & Elevation (Clinometer) · Sine & Cosine Laws *(migrated)* (**Triangle Lab · Rescue**) · Surveying & Navigation (**Triangle Lab · Sailing**) |
+| Enriched | 🟡 3/6 | Circle Theorems *(migrated)* (Desmos inscribed-angle explorer) · Quadratic Inequalities (Desmos shader) · Vieta & a Preview of i (Desmos root spy) · *(radicals, contest/AM-GM, sequences: later)* |
+
+New widgets in Batch B (4): Factor Lab (expand / lockpick / complete the square), Projectile Launch Challenge, Quadratic Optimizer (tickets / river fence), Triangle Lab (shadows / SSA / sine law / cosine law; reusable for MCR3U ambiguous case).
 
 ## MCR3U — Grade 11 (1 topic)
 
@@ -94,7 +96,7 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 
 ## Phase 2 plan (suggested batch order)
 1. ~~**Batch A, MTH1W finish**~~ ✅ done: 19 new topics, 7 new widgets.
-2. **Batch B, MPM2D finish:** Units 3–4 Quadratics (11), Unit 5 Trig (4 more), Enriched (3–4). New widget: *Projectile Launch Challenge*.
+2. ~~**Batch B, MPM2D finish**~~ ✅ done: 18 new topics, 4 new widgets.
 3. **Batch C, MCR3U:** Units 1–5 + rest of 6 (~30). New widgets: *Ferris Wheel / Tide Sinusoid*, *Half-Life Explorer*.
 4. **Batch D, MHF4U:** ~33 boxes. New widget: *Richter / Decibel Log Scale*.
 5. **Batch E, MCV4U:** ~27 boxes. New widgets: *Secant → Tangent Slope Lab*, *Box-Volume Optimizer*.
