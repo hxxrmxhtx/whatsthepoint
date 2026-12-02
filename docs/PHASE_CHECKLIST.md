@@ -34,7 +34,7 @@ New widgets in Batch A (7): Poll-Rigging Lab, Chart Truth Lab (reusable for MDM4
 
 New widgets in Batch B (4): Factor Lab (expand / lockpick / complete the square), Projectile Launch Challenge, Quadratic Optimizer (tickets / river fence), Triangle Lab (shadows / SSA / sine law / cosine law; reusable for MCR3U ambiguous case).
 
-## MCR3U — Grade 11 (36 topics) ✅ Phase 2 Batch C complete
+## MCR3U — Grade 11 (37 topics) ✅ Phase 2 Batch C complete
 
 | Unit | Status | Topic Boxes |
 |---|---|---|
@@ -44,23 +44,27 @@ New widgets in Batch B (4): Factor Lab (expand / lockpick / complete the square)
 | **4 · Exponential Functions** | ✅ 6/6 | Exponent Laws (**Decay Lab · Doubling**) · Graphing Growth & Decay *(migrated)* (Desmos) · Half-Life & Doubling *(migrated)* (**Decay Lab · Caffeine / C-14**) · Solving with Common Bases (Desmos) · Transformations / Cooling (Desmos) · Intro to Logarithms (**Log Guessing Game**) |
 | **5 · Trigonometric Functions** | ✅ 6/6 | Standard Position & Special Triangles (**Unit Circle Lab · Dial**) · Exact Values & CAST (**Unit Circle Lab · Quiz**) · Ambiguous Case & 3D (**Triangle Lab · SSA**) · Identities (Desmos identity-or-fake) · Graphing Sine & Cosine (Desmos wave match) · Periodic Modelling (**Sinusoid Lab · Ferris / Tides**) |
 | **6 · Discrete Functions** | ✅ 4 boxes / 5 expectations | Recursive vs Explicit (Desmos dots) · Series, Sigma & Pascal *(migrated)* (**Money X-Ray · Salary**) · Annuities & Future Value *(migrated)* (Compound Interest Lab) · Loans & Mortgages *(migrated)* (**Money X-Ray · Mortgage**) |
-| Enriched | 🟡 4/7 | Radian Measure (**Unit Circle Lab · radians**) · Rates of Change (Desmos secant→tangent) · Fibonacci, φ & Binomial Theorem (Desmos ratio race) · Absolute Value Equations (Desmos V-graph) · *(contest math, logs beyond common bases, cubes/remainder theorem: later)* |
+| Enriched | 🟡 5/7 | Radian Measure (**Unit Circle Lab · radians**) · Rates of Change (Desmos secant→tangent) · Fibonacci, φ & Binomial Theorem (Desmos ratio race) · Absolute Value Equations (Desmos V-graph) · Radical Equations *(migrated)* (Desmos) · *(contest math, logs beyond common bases, cubes/remainder theorem: later)* |
 
 New widgets in Batch C (6): Function Machine (vending / cipher), Decay Lab (caffeine / carbon-14 / doubling), Log Guessing Game, Unit Circle Lab (dial / exact-value quiz, degrees or radians), Sinusoid Lab (Ferris wheel / Bay of Fundy tides), Money X-Ray (mortgage amortization / salary series).
 
-Legacy "Radical Equations" was not migrated; it fits MHF4U/MCR3U enriched and is queued for Batch D.
+Legacy "Radical Equations" was migrated in Batch D as an MCR3U enriched topic.
 
-## MHF4U — Grade 12 (0 topics, outlines live)
+## MHF4U — Grade 12 (39 topics) ✅ Phase 2 Batch D complete
 
-| Unit | Status | Legacy topics to migrate |
+| Unit | Status | Topic Boxes |
 |---|---|---|
-| 1 · Characteristics of Functions | ⬜ 0/4 | — |
-| 2 · Polynomial Functions | ⬜ 0/6 | Polynomial & Rational Functions · Remainder & Factor Theorems |
-| 3 · Rational Functions | ⬜ 0/5 | — |
-| 4 · Trigonometric Functions | ⬜ 0/8 | Radian Measure · Compound & Double Angle · Reciprocal Trig Ratios |
-| 5 · Exponential & Logarithmic | ⬜ 0/6 | Logarithmic Scales · Natural Log & e |
-| 6 · Combining Functions & Rates | ⬜ 0/4 | — |
-| Enriched | ⬜ 0/7 | Matrices & Data Arrays |
+| **1 · Characteristics of Functions** | ✅ 5 boxes / 4 expectations | Key Features & Intervals (Desmos highlighter) · Even & Odd Symmetry (Desmos detector) · Transformations & Mapping Key Points (Desmos studio) · Inverse Functions (Desmos mirror) · Average vs Instantaneous Rates (**Rate Lab · Ball**) |
+| **2 · Polynomial Functions** | ✅ 6/6 | End Behaviour, Zeros & Multiplicity (**Zero Builder**) · Division, Remainder & Factor Theorems *(migrated)* (**Division Machine · Synthetic**) · Factoring Degree ≥ 3 (**Division Machine · Factor Finder**) · Solving Polynomial Equations (Desmos box designer) · Polynomial Inequalities (Desmos profit shader) · Families & Modelling (**Zero Builder · Mystery**) |
+| **3 · Rational Functions** | ✅ 5/5 | Reciprocal Functions (Desmos) · Asymptotes & Holes (Desmos) · Graphing Rational Functions *(migrated: Polynomial & Rational Functions)* (Desmos medicine curve) · Rational Equations & Inequalities (**Rational Lab · Average cost**) · Applications: Mixtures, Work & Speed (**Rational Lab · Tank**) |
+| **4 · Trigonometric Functions** | ✅ 8/8 | Radian Measure, Arcs & Sectors *(migrated)* (Desmos sector) · Unit Circle in Radians (**Unit Circle Lab · Quiz, radians**) · Sinusoids in Radians (Desmos wave matcher) · Reciprocal Trig *(migrated)* (Desmos) · Compound & Double Angle *(migrated)* (**Wave Mixer · Noise cancelling**) · Proving Identities (Desmos) · Solving Trig Equations (Desmos tide windows) · Rates in Periodic Models (**Rate Lab · Tide**) |
+| **5 · Exponential & Logarithmic** | ✅ 6/6 | The Number e *(migrated: Natural Log & e)* (Desmos) · Log Functions & Graphs (Desmos) · Laws of Logarithms (**Log Scale Lab · Decibels**) · Solving Exp & Log Equations (Desmos savings) · Log Scales *(migrated)* (**Log Scale Lab · Earthquakes**) · Rates in Exp/Log Models (**Rate Lab · Investment**) |
+| **6 · Combining Functions & Rates** | ✅ 5 boxes / 4 expectations | Sums, Products & Quotients (Desmos) · Composition (Desmos order tester) · Behaviour of Combined Functions (**Wave Mixer · Beats**) · Rates in Context (**Rate Lab · Medicine**) · Derivative Preview (Desmos slope function) |
+| Enriched | 🟡 4/7 | Polar & Parametric (Desmos) · Complex Numbers (Desmos complex plane) · Conic Sections (Desmos foci) · Logistic Growth (Desmos S-curve) · *(inverse trig/hyperbolic, induction/limits, matrices: later)* |
+
+New widgets in Batch D (6): Polynomial Zero Builder (build / mystery match with sign chart), Division Machine (synthetic division / rational-root factor finder), Rational Function Lab (mixing tank / average cost), Wave Mixer (noise cancelling / beats), Log Scale Lab (earthquakes / decibels / pH), Rate of Change Lab (ball / investment / tide / medicine; reusable for MCV4U). Plus a shared full-plane chart helper.
+
+Also added: MCR3U Enriched **Radical Equations & Extraneous Roots** *(migrated)*. Legacy "Matrices & Data Arrays" is queued for a later enriched pass.
 
 ## MCV4U — Grade 12 (1 topic)
 
@@ -102,7 +106,7 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 1. ~~**Batch A, MTH1W finish**~~ ✅ done: 19 new topics, 7 new widgets.
 2. ~~**Batch B, MPM2D finish**~~ ✅ done: 18 new topics, 4 new widgets.
 3. ~~**Batch C, MCR3U**~~ ✅ done: 35 new topics, 6 new widgets.
-4. **Batch D, MHF4U:** ~33 boxes. New widget: *Richter / Decibel Log Scale*.
+4. ~~**Batch D, MHF4U**~~ ✅ done: 39 new topics (+1 MCR3U), 6 new widgets.
 5. **Batch E, MCV4U:** ~27 boxes. New widgets: *Secant → Tangent Slope Lab*, *Box-Volume Optimizer*.
 6. **Batch F, MDM4U:** ~25 boxes. New widget: *Misleading Y-Axis Chart Manipulator*.
 7. **Batch G, General Foundations:** ~15 cross-course hubs.
