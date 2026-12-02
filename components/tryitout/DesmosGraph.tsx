@@ -122,17 +122,23 @@ export function DesmosGraph({
           black: D.Colors.BLACK,
         }
         c.setExpressions(
-          expressions.map((e) => ({
-            id: e.id,
-            latex: e.latex,
-            color: e.color ? colorMap[e.color] : undefined,
-            hidden: e.hidden,
-            label: e.label,
-            showLabel: e.showLabel,
-            pointStyle: e.pointStyle ? D.Styles[e.pointStyle] : undefined,
-            lineStyle: e.lineStyle ? D.Styles[e.lineStyle] : undefined,
-            sliderBounds: e.slider ? { min: String(e.slider.min), max: String(e.slider.max), step: String(e.slider.step) } : undefined,
-          })),
+          // Desmos treats a present-but-undefined key as a value ("undefined" label),
+          // so only include optional keys that are actually set.
+          expressions.map((e) =>
+            Object.fromEntries(
+              Object.entries({
+                id: e.id,
+                latex: e.latex,
+                color: e.color ? colorMap[e.color] : undefined,
+                hidden: e.hidden,
+                label: e.label,
+                showLabel: e.showLabel,
+                pointStyle: e.pointStyle ? D.Styles[e.pointStyle] : undefined,
+                lineStyle: e.lineStyle ? D.Styles[e.lineStyle] : undefined,
+                sliderBounds: e.slider ? { min: String(e.slider.min), max: String(e.slider.max), step: String(e.slider.step) } : undefined,
+              }).filter(([, v]) => v !== undefined),
+            ),
+          ),
         )
         calc.current = c
         frame(c)
