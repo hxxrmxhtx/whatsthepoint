@@ -1,5 +1,11 @@
 import type { Course } from "../../types/curriculum"
+import { mcr3uUnit1Topics } from "../topics/mcr3u/unit-1-functions"
+import { mcr3uUnit2Topics } from "../topics/mcr3u/unit-2-equivalent-expressions"
+import { mcr3uUnit3Topics } from "../topics/mcr3u/unit-3-quadratic-functions"
+import { mcr3uUnit4Topics } from "../topics/mcr3u/unit-4-exponential-functions"
+import { mcr3uUnit5Topics } from "../topics/mcr3u/unit-5-trigonometric-functions"
 import { mcr3uUnit6Topics } from "../topics/mcr3u/unit-6-discrete-functions"
+import { mcr3uEnrichedTopics } from "../topics/mcr3u/enriched"
 
 export const mcr3u: Course = {
   id: "mcr3u",
@@ -24,7 +30,7 @@ export const mcr3u: Course = {
         "Inverse functions: graphs, equations, one-to-one tests, restrictions",
         "Piecewise functions; operations on functions previewed",
       ],
-      topics: [],
+      topics: mcr3uUnit1Topics,
     },
     {
       id: "mcr3u-u2",
@@ -39,7 +45,7 @@ export const mcr3u: Course = {
         "Adding, subtracting, multiplying and dividing rational expressions",
         "Solving rational equations; restrictions on variables",
       ],
-      topics: [],
+      topics: mcr3uUnit2Topics,
     },
     {
       id: "mcr3u-u3",
@@ -55,7 +61,7 @@ export const mcr3u: Course = {
         "Modelling real-world quadratics (revenue, projectile, area)",
         "Linear-quadratic systems; quadratic-quadratic intersections",
       ],
-      topics: [],
+      topics: mcr3uUnit3Topics,
     },
     {
       id: "mcr3u-u4",
@@ -71,7 +77,7 @@ export const mcr3u: Course = {
         "Transformations of exponential functions",
         "Intro to logarithms where used (inverse of exponentials)",
       ],
-      topics: [],
+      topics: mcr3uUnit4Topics,
     },
     {
       id: "mcr3u-u5",
@@ -87,7 +93,7 @@ export const mcr3u: Course = {
         "Graphing sine and cosine; amplitude, period, phase shift, vertical shift",
         "Modelling periodic phenomena (tides, Ferris wheels, sound)",
       ],
-      topics: [],
+      topics: mcr3uUnit5Topics,
     },
     {
       id: "mcr3u-u6",
@@ -119,7 +125,7 @@ export const mcr3u: Course = {
         "Contest math (CEMC Euclid/Galois), logarithms beyond common bases",
         "Technology: Desmos, Python plots, spreadsheet amortization",
       ],
-      topics: [],
+      topics: mcr3uEnrichedTopics,
     },
   ],
 }

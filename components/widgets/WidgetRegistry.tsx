@@ -87,6 +87,30 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Triangle Lab",
     component: dynamic(() => import("./TriangleLab"), { ssr: false, loading: Loading }),
   },
+  "function-machine": {
+    name: "Function Machine",
+    component: dynamic(() => import("./FunctionMachine"), { ssr: false, loading: Loading }),
+  },
+  "decay-lab": {
+    name: "Exponential Decay Lab",
+    component: dynamic(() => import("./DecayLab"), { ssr: false, loading: Loading }),
+  },
+  "log-guess": {
+    name: "Logarithm Guessing Game",
+    component: dynamic(() => import("./LogGuess"), { ssr: false, loading: Loading }),
+  },
+  "unit-circle-lab": {
+    name: "Unit Circle Lab",
+    component: dynamic(() => import("./UnitCircleLab"), { ssr: false, loading: Loading }),
+  },
+  "sinusoid-lab": {
+    name: "Sinusoid Lab",
+    component: dynamic(() => import("./SinusoidLab"), { ssr: false, loading: Loading }),
+  },
+  "amortization-xray": {
+    name: "Mortgage & Series X-Ray",
+    component: dynamic(() => import("./AmortizationXray"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

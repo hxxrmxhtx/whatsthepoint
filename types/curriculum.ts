@@ -97,6 +97,12 @@ export type WidgetId =
   | "projectile-launch"
   | "quadratic-optimizer"
   | "triangle-lab"
+  | "function-machine"
+  | "decay-lab"
+  | "log-guess"
+  | "unit-circle-lab"
+  | "sinusoid-lab"
+  | "amortization-xray"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -129,6 +135,12 @@ export interface WidgetConfigMap {
   "projectile-launch": { speed?: number; angle?: number; height?: number }
   "quadratic-optimizer": { startTab?: "tickets" | "fence" }
   "triangle-lab": { startTab?: "shadow" | "ssa" | "sine" | "cosine" }
+  "function-machine": { startTab?: "vending" | "cipher" }
+  "decay-lab": { startTab?: "caffeine" | "carbon" | "doubling" }
+  "log-guess": { max?: number }
+  "unit-circle-lab": { startTab?: "dial" | "quiz"; radians?: boolean }
+  "sinusoid-lab": { startTab?: "ferris" | "tides" }
+  "amortization-xray": { startTab?: "mortgage" | "salary" }
 }
 
 export type WidgetTryItOut = {
