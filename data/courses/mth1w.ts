@@ -1,7 +1,20 @@
 import type { Course } from "../../types/curriculum"
 import { mth1wUnit1Topics } from "../topics/mth1w/unit-1-number"
 import { mth1wUnit2Topics } from "../topics/mth1w/unit-2-algebra"
+import { mth1wUnit3Topics } from "../topics/mth1w/unit-3-data"
+import { mth1wUnit4Topics } from "../topics/mth1w/unit-4-geometry-measurement"
 import { mth1wUnit5Topics } from "../topics/mth1w/unit-5-financial-literacy"
+import { mth1wEnrichedTopics } from "../topics/mth1w/enriched"
+
+/** Unit 5 in teaching order: budget first, then interest, value change, comparisons, everyday percents. */
+const UNIT5_ORDER = [
+  "mth1w-budgeting-income-saving",
+  "mth1w-simple-compound-interest",
+  "mth1w-appreciation-depreciation",
+  "mth1w-comparing-financial-options",
+  "mth1w-tax-discounts-currency",
+]
+const unit5 = [...mth1wUnit5Topics].sort((a, b) => UNIT5_ORDER.indexOf(a.id) - UNIT5_ORDER.indexOf(b.id))
 
 export const mth1w: Course = {
   id: "mth1w",
@@ -57,7 +70,7 @@ export const mth1w: Course = {
         "Probability: theoretical vs experimental, simple events",
         "Mathematical modelling with data",
       ],
-      topics: [],
+      topics: mth1wUnit3Topics,
     },
     {
       id: "mth1w-u4",
@@ -73,7 +86,7 @@ export const mth1w: Course = {
         "Unit conversions (metric/imperial)",
         "Geometric constructions, circle properties",
       ],
-      topics: [],
+      topics: mth1wUnit4Topics,
     },
     {
       id: "mth1w-u5",
@@ -88,7 +101,7 @@ export const mth1w: Course = {
         "Comparing financial options and decision-making",
         "Currency exchange, sales tax, discounts and markups",
       ],
-      topics: mth1wUnit5Topics,
+      topics: unit5,
     },
     {
       id: "mth1w-enriched",
@@ -103,7 +116,7 @@ export const mth1w: Course = {
         "Programming in Python/Scratch with data and geometry; spreadsheet modelling",
         "Irrational numbers (π, √2), simple surds, rational vs irrational classification",
       ],
-      topics: [],
+      topics: mth1wEnrichedTopics,
     },
   ],
 }

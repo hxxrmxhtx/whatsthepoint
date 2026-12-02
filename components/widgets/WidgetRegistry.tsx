@@ -43,6 +43,34 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Probability Lab: Monty Hall · Galton · Passwords",
     component: dynamic(() => import("./ProbabilityGaltonMontyLab"), { ssr: false, loading: Loading }),
   },
+  "poll-rigging-lab": {
+    name: "Poll-Rigging Lab",
+    component: dynamic(() => import("./PollRiggingLab"), { ssr: false, loading: Loading }),
+  },
+  "chart-truth-lab": {
+    name: "Chart Truth Lab",
+    component: dynamic(() => import("./ChartTruthLab"), { ssr: false, loading: Loading }),
+  },
+  "mean-median-lab": {
+    name: "Mean vs Median Lab",
+    component: dynamic(() => import("./MeanMedianLab"), { ssr: false, loading: Loading }),
+  },
+  "dice-experiment-lab": {
+    name: "Loaded-Die Inspector",
+    component: dynamic(() => import("./DiceExperimentLab"), { ssr: false, loading: Loading }),
+  },
+  "can-design-studio": {
+    name: "Soda-Can Design Studio",
+    component: dynamic(() => import("./CanDesignStudio"), { ssr: false, loading: Loading }),
+  },
+  "tv-size-checker": {
+    name: "TV Size Mythbuster",
+    component: dynamic(() => import("./TvSizeChecker"), { ssr: false, loading: Loading }),
+  },
+  "prime-sieve": {
+    name: "Prime Sieve & Factor Lab",
+    component: dynamic(() => import("./PrimeSieve"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

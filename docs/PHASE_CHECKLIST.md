@@ -8,16 +8,18 @@ Every ✅ topic passes the build-time quality gate (`lib/validate.ts`): 3–4 ho
 
 ---
 
-## MTH1W — Grade 9 (12 topics)
+## MTH1W — Grade 9 (31 topics) ✅ Phase 2 Batch A complete
 
 | Unit | Status | Topic Boxes (Try It Out mode) |
 |---|---|---|
 | **1 · Number** | ✅ 4/4 expectations | Rational Numbers & Order of Operations (PhET Number Line: Operations) · Exponents & Exponent Laws (Desmos) · Percentages, Ratios & Unit Rates (PhET Unit Rates) · Scientific Notation, Estimation & Square Roots (Probability Lab: Password) |
-| **2 · Algebra (incl. Coding)** | ✅ 7/7 | Algebraic Expressions & Like Terms (PhET Expression Exchange) · Polynomial Operations & Distributive Property (PhET Area Model Algebra) · Solving Multi-Step Linear Equations *(migrated)* (PhET Equality Explorer) · Linear Inequalities (Break-Even Simulator) · Linear vs Non-Linear Relations (Compound Interest Lab) · Slope, Rate of Change & y = mx + b *(migrated)* (Desmos) · Coding, Algorithms & Flowcharts (Blockly Games Maze) |
-| 3 · Data | ⬜ 0/6 | — |
-| 4 · Geometry & Measurement | ⬜ 0/6 | (legacy: Pythagorean Theorem → migrate here) |
-| **5 · Financial Literacy** | 🟡 1/5 | Simple vs Compound Interest (Compound Interest Lab) |
-| Enriched / Extension | ⬜ 0/5 | — |
+| **2 · Algebra (incl. Coding)** | ✅ 7/7 | Algebraic Expressions & Like Terms (PhET Expression Exchange) · Polynomial Operations (PhET Area Model Algebra) · Solving Multi-Step Linear Equations *(migrated)* (PhET Equality Explorer) · Linear Inequalities (Break-Even Simulator) · Linear vs Non-Linear Relations (Compound Interest Lab) · Slope & y = mx + b *(migrated)* (Desmos) · Coding & Algorithms (Blockly Games Maze) |
+| **3 · Data** | ✅ 6/6 | Sampling, Bias & Surveys (**Poll-Rigging Lab**) · Representing Data (**Chart Truth Lab**) · Mean, Median, Mode & Outliers (**Mean vs Median Lab**) · Scatter Plots & Lines of Best Fit (Desmos, error score) · Theoretical vs Experimental Probability (**Loaded-Die Inspector**) · Modelling with Data (CODAP) |
+| **4 · Geometry & Measurement** | ✅ 6/6 | Angle Relationships (GeoGebra) · Pythagorean Theorem *(migrated)* (**TV Size Mythbuster**) · Perimeter & Area of Composites (PhET Area Builder) · Surface Area & Volume (**Soda-Can Design Studio**) · Unit Conversions (Desmos °C/°F) · Constructions & Circles (Euclidea) |
+| **5 · Financial Literacy** | ✅ 5/5 | Budgeting, Income & Saving Goals (FCAC Budget Planner) · Simple vs Compound Interest (Compound Interest Lab) · Appreciation & Depreciation (Desmos) · Comparing Financial Options (Desmos) · Sales Tax, Discounts & Currency (Bank of Canada converter) |
+| Enriched / Extension | 🟡 3/5 | Primes, Divisibility, GCF & LCM (**Prime Sieve & Factor Lab**) · Patterns & Diophantine Puzzles (Desmos lattice) · Irrational Numbers & Surds (Desmos) · *(coding/spreadsheets: later)* |
+
+New widgets in Batch A (7): Poll-Rigging Lab, Chart Truth Lab (reusable for MDM4U misleading-graph topic), Mean vs Median Lab, Loaded-Die Inspector, Soda-Can Design Studio, TV Size Mythbuster, Prime Sieve & Factor Lab.
 
 ## MPM2D — Grade 10 (11 topics)
 
@@ -91,7 +93,7 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 **Queued for Phase 2 (re-authored to the new schema, not copied):** all remaining legacy topics, listed beside their target units above.
 
 ## Phase 2 plan (suggested batch order)
-1. **Batch A, MTH1W finish:** Unit 3 Data (6), Unit 4 Geometry (6), Unit 5 Finance (4 more), Enriched (3–5).
+1. ~~**Batch A, MTH1W finish**~~ ✅ done: 19 new topics, 7 new widgets.
 2. **Batch B, MPM2D finish:** Units 3–4 Quadratics (11), Unit 5 Trig (4 more), Enriched (3–4). New widget: *Projectile Launch Challenge*.
 3. **Batch C, MCR3U:** Units 1–5 + rest of 6 (~30). New widgets: *Ferris Wheel / Tide Sinusoid*, *Half-Life Explorer*.
 4. **Batch D, MHF4U:** ~33 boxes. New widget: *Richter / Decibel Log Scale*.

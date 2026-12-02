@@ -86,6 +86,13 @@ export type WidgetId =
   | "trig-height-clinometer"
   | "vector-crosswind-sim"
   | "probability-lab"
+  | "poll-rigging-lab"
+  | "chart-truth-lab"
+  | "mean-median-lab"
+  | "dice-experiment-lab"
+  | "can-design-studio"
+  | "tv-size-checker"
+  | "prime-sieve"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -107,6 +114,13 @@ export interface WidgetConfigMap {
   "trig-height-clinometer": { mode?: "elevation" | "depression"; targetName?: string }
   "vector-crosswind-sim": { windSpeed?: number; windFromDeg?: number; airspeed?: number }
   "probability-lab": { startTab?: "monty" | "galton" | "password" }
+  "poll-rigging-lab": { sampleSize?: number }
+  "chart-truth-lab": { startTab?: "axis" | "type" }
+  "mean-median-lab": { startTab?: "salaries" | "grades" }
+  "dice-experiment-lab": { startTab?: "mystery" | "sums" }
+  "can-design-studio": { volume?: number }
+  "tv-size-checker": { diagonal?: number; cabinetWidthCm?: number; cabinetHeightCm?: number }
+  "prime-sieve": { startTab?: "sieve" | "goldbach" | "gcf" }
 }
 
 export type WidgetTryItOut = {
@@ -130,6 +144,10 @@ export type ActivityProvider =
   | "Desmos Classroom"
   | "Blockly Games"
   | "CEMC"
+  | "CODAP"
+  | "FCAC (Canada.ca)"
+  | "Bank of Canada"
+  | "Euclidea"
 
 export interface CuratedActivityTryItOut {
   mode: "curated-activity"
