@@ -111,6 +111,30 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Mortgage & Series X-Ray",
     component: dynamic(() => import("./AmortizationXray"), { ssr: false, loading: Loading }),
   },
+  "zero-builder": {
+    name: "Polynomial Zero Builder",
+    component: dynamic(() => import("./ZeroBuilder"), { ssr: false, loading: Loading }),
+  },
+  "division-machine": {
+    name: "Division Machine",
+    component: dynamic(() => import("./DivisionMachine"), { ssr: false, loading: Loading }),
+  },
+  "rational-lab": {
+    name: "Rational Function Lab",
+    component: dynamic(() => import("./RationalLab"), { ssr: false, loading: Loading }),
+  },
+  "wave-mixer": {
+    name: "Wave Mixer",
+    component: dynamic(() => import("./WaveMixer"), { ssr: false, loading: Loading }),
+  },
+  "log-scale-lab": {
+    name: "Log Scale Lab",
+    component: dynamic(() => import("./LogScaleLab"), { ssr: false, loading: Loading }),
+  },
+  "rate-lab": {
+    name: "Rate of Change Lab",
+    component: dynamic(() => import("./RateLab"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

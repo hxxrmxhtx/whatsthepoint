@@ -103,6 +103,12 @@ export type WidgetId =
   | "unit-circle-lab"
   | "sinusoid-lab"
   | "amortization-xray"
+  | "zero-builder"
+  | "division-machine"
+  | "rational-lab"
+  | "wave-mixer"
+  | "log-scale-lab"
+  | "rate-lab"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -141,6 +147,12 @@ export interface WidgetConfigMap {
   "unit-circle-lab": { startTab?: "dial" | "quiz"; radians?: boolean }
   "sinusoid-lab": { startTab?: "ferris" | "tides" }
   "amortization-xray": { startTab?: "mortgage" | "salary" }
+  "zero-builder": { startTab?: "build" | "mystery"; a?: number }
+  "division-machine": { startTab?: "divide" | "factor"; coeffs?: number[]; c?: number }
+  "rational-lab": { startTab?: "tank" | "cost" }
+  "wave-mixer": { startTab?: "cancel" | "beats" }
+  "log-scale-lab": { startTab?: "richter" | "decibel" | "ph" }
+  "rate-lab": { fn?: "ball" | "money" | "tide" | "medicine"; a?: number }
 }
 
 export type WidgetTryItOut = {

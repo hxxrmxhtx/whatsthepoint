@@ -347,4 +347,91 @@ export const mcr3uEnrichedTopics: Topic[] = [
       bounds: { left: -6, right: 9, bottom: -3, top: 14 },
     },
   },
+  /* ------------------------------------------------------------------ */
+  {
+    id: "mcr3u-radical-equations",
+    title: "Radical Equations & Extraneous Roots",
+    teaser: "How do police estimate a car's speed from its skid marks?",
+    level: "enriched",
+    tags: ["radical equations", "square roots", "extraneous roots", "squaring both sides", "skid marks", "checking solutions"],
+    covers: [4],
+    migratedFrom: "Radical Equations",
+    whyLearn: [
+      {
+        q: "How can skid marks reveal a car's speed?",
+        a: "Collision investigators use ⟦v = \\sqrt{254fd}⟧ km/h, where d is the skid length in metres and f is the road's friction coefficient. 40 m of skid on dry asphalt (f = 0.7) means about 84 km/h.",
+      },
+      {
+        q: "Why do radical equations need checking?",
+        a: "Squaring both sides can create solutions that don't work in the original. In ⟦\\sqrt{x + 7} = x - 5⟧, squaring gives x = 9 or x = 2, but x = 2 would need ⟦3 = -3⟧.",
+      },
+      {
+        q: "Where else do square roots appear in formulas?",
+        a: "Pendulum periods, the distance to the horizon, falling times and the Pythagorean theorem all involve square roots, and solving them backwards means solving radical equations.",
+      },
+    ],
+    coreMath: {
+      summary:
+        "A **radical equation** has the variable under a root. To solve: **isolate** one radical, **square** both sides (or raise to the matching power), solve the resulting equation, and **check every answer** in the original. Squaring can introduce **extraneous roots**, because both ⟦a⟧ and ⟦-a⟧ square to the same thing. With two radicals, isolate one, square, then isolate and square again.",
+      formulas: [
+        { label: "Isolate and square", latex: tex`\sqrt{x + 7} = x - 5 \Rightarrow x + 7 = x^2 - 10x + 25` },
+        { label: "Check", latex: tex`x = 9:\ \sqrt{16} = 4 \ \checkmark \qquad x = 2:\ \sqrt{9} = 3 \ne -3 \ \times` },
+        { label: "Skid-mark speed", latex: tex`v = \sqrt{254fd} \Rightarrow d = \frac{v^2}{254f}` },
+      ],
+      keyIdeas: [
+        "A square root is never negative, so ⟦\\sqrt{A} = B⟧ requires B ≥ 0.",
+        "Isolate the radical before squaring; don't square a sum term by term.",
+        "Check in the original equation, not the squared one.",
+        "The radicand must be ≥ 0 for a real square root.",
+      ],
+    },
+    civilian: {
+      title: "Reading skid marks",
+      scenario:
+        "After a collision, investigators measure 40 m of skid marks on dry asphalt (friction coefficient about 0.7). Speed: ⟦v = \\sqrt{254(0.7)(40)} = \\sqrt{7112} \\approx 84⟧ km/h. Working backwards, a car braking from 100 km/h on the same road would skid ⟦d = \\frac{100^2}{254(0.7)} \\approx 56⟧ m. On wet pavement, with lower friction, the same speed leaves much longer marks.",
+      figures: [
+        { label: "Skid length", value: "40 m" },
+        { label: "Estimated speed", value: "≈ 84 km/h" },
+        { label: "From 100 km/h", value: "≈ 56 m skid" },
+      ],
+      takeaway: "Solving radical formulas backwards turns evidence into answers.",
+    },
+    careers: [
+      { title: "Collision Reconstructionist", sector: "Law Enforcement", description: "Estimates vehicle speeds from skid marks and crush damage using square-root formulas." },
+      { title: "Civil Engineer", sector: "Transportation", description: "Calculates safe stopping distances to set speed limits and design intersections." },
+      { title: "Physicist", sector: "Science", description: "Solves radical equations from formulas for pendulums, falling objects and orbits." },
+    ],
+    mathInAction: {
+      problem:
+        "(a) Solve ⟦\\sqrt{x + 7} = x - 5⟧.\n(b) Solve ⟦\\sqrt{2x + 3} - \\sqrt{x + 1} = 1⟧.\n(c) Skid marks are 40 m long on a road with f = 0.7. Estimate the speed.",
+      parts: ["One radical", "Two radicals", "Skid marks"],
+      steps: [
+        { text: "(a) Square both sides.", latex: tex`x + 7 = x^2 - 10x + 25 \Rightarrow x^2 - 11x + 18 = 0 \Rightarrow (x - 9)(x - 2) = 0` },
+        { text: "Check: x = 9 gives 4 = 4 ✓; x = 2 gives 3 = −3 ✗. So x = 9." },
+        { text: "(b) Isolate one radical and square.", latex: tex`\sqrt{2x + 3} = 1 + \sqrt{x + 1} \Rightarrow 2x + 3 = 1 + 2\sqrt{x + 1} + x + 1 \Rightarrow x + 1 = 2\sqrt{x + 1}` },
+        { text: "Let ⟦u = \\sqrt{x + 1}⟧: ⟦u^2 = 2u⟧, so u = 0 or u = 2, giving x = −1 or x = 3. Check: x = −1: 1 − 0 = 1 ✓; x = 3: 3 − 2 = 1 ✓." },
+        { text: "(c)", latex: tex`v = \sqrt{254(0.7)(40)} = \sqrt{7112} \approx 84 \text{ km/h}` },
+      ],
+      answer: "(a) **x = 9** (x = 2 is extraneous). (b) **x = −1 or x = 3**. (c) About **84 km/h**.",
+    },
+    tryItOut: {
+      mode: "desmos",
+      title: "Where Extraneous Roots Come From",
+      mission: "The blue curve is y = √(x + 7) and the orange line is y = x − 5. The dashed curve is y = −√(x + 7): squaring can't tell blue and dashed apart, so the extra root appears where the line meets the dashed curve.",
+      challenges: [
+        "Find the real intersection of blue and orange. Does it match x = 9?",
+        "Find where the line meets the dashed curve. Which algebraic root is that?",
+        "Change the line's intercept c. Find a value of c with no real solution.",
+        "Turn on the skid-mark curve v = √(254 × 0.7 × d) and read the speed for d = 40.",
+      ],
+      expressions: [
+        { id: "r", latex: "y=\\sqrt{x+7}", color: "blue" },
+        { id: "rn", latex: "y=-\\sqrt{x+7}", color: "blue", lineStyle: "DASHED" },
+        { id: "c", latex: "c=-5", slider: { min: -12, max: 5, step: 0.5 } },
+        { id: "l", latex: "y=x+c", color: "orange" },
+        { id: "skid", latex: "y=\\sqrt{254\\cdot0.7x}\\left\\{x\\ge0\\right\\}", color: "green", hidden: true },
+      ],
+      bounds: { left: -9, right: 14, bottom: -6, top: 8 },
+    },
+  },
 ]

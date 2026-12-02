@@ -1,4 +1,11 @@
 import type { Course } from "../../types/curriculum"
+import { mhf4uUnit1Topics } from "../topics/mhf4u/unit-1-characteristics"
+import { mhf4uUnit2Topics } from "../topics/mhf4u/unit-2-polynomials"
+import { mhf4uUnit3Topics } from "../topics/mhf4u/unit-3-rational"
+import { mhf4uUnit4Topics } from "../topics/mhf4u/unit-4-trigonometry"
+import { mhf4uUnit5Topics } from "../topics/mhf4u/unit-5-exp-log"
+import { mhf4uUnit6Topics } from "../topics/mhf4u/unit-6-combining"
+import { mhf4uEnrichedTopics } from "../topics/mhf4u/enriched"
 
 export const mhf4u: Course = {
   id: "mhf4u",
@@ -21,7 +28,7 @@ export const mhf4u: Course = {
         "Composition and inverses; combining functions",
         "Rates of change: average vs instantaneous (secant and tangent)",
       ],
-      topics: [],
+      topics: mhf4uUnit1Topics,
     },
     {
       id: "mhf4u-u2",
@@ -37,7 +44,7 @@ export const mhf4u: Course = {
         "Polynomial inequalities (interval/sign charts)",
         "Families of polynomial functions; modelling",
       ],
-      topics: [],
+      topics: mhf4uUnit2Topics,
     },
     {
       id: "mhf4u-u3",
@@ -52,7 +59,7 @@ export const mhf4u: Course = {
         "Solving rational equations and inequalities",
         "Applications (concentration, work, speed problems)",
       ],
-      topics: [],
+      topics: mhf4uUnit3Topics,
     },
     {
       id: "mhf4u-u4",
@@ -70,7 +77,7 @@ export const mhf4u: Course = {
         "Solving trigonometric equations (including quadratic in form)",
         "Rates of change of trig functions; modelling periodic phenomena",
       ],
-      topics: [],
+      topics: mhf4uUnit4Topics,
     },
     {
       id: "mhf4u-u5",
@@ -86,7 +93,7 @@ export const mhf4u: Course = {
         "Word problems: growth/decay, pH, decibels, Richter scale, finance",
         "Rates of change for exponential/log models",
       ],
-      topics: [],
+      topics: mhf4uUnit5Topics,
     },
     {
       id: "mhf4u-u6",
@@ -100,7 +107,7 @@ export const mhf4u: Course = {
         "Average and instantaneous rates of change in context",
         "Preview of derivative as limit of difference quotient",
       ],
-      topics: [],
+      topics: mhf4uUnit6Topics,
     },
     {
       id: "mhf4u-enriched",
@@ -117,7 +124,7 @@ export const mhf4u: Course = {
         "Fundamental theorem of algebra, rational root theorem, Descartes' rule of signs",
         "Matrices and systems (intro); logistic and piecewise models",
       ],
-      topics: [],
+      topics: mhf4uEnrichedTopics,
     },
   ],
 }
