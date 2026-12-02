@@ -34,17 +34,21 @@ New widgets in Batch A (7): Poll-Rigging Lab, Chart Truth Lab (reusable for MDM4
 
 New widgets in Batch B (4): Factor Lab (expand / lockpick / complete the square), Projectile Launch Challenge, Quadratic Optimizer (tickets / river fence), Triangle Lab (shadows / SSA / sine law / cosine law; reusable for MCR3U ambiguous case).
 
-## MCR3U — Grade 11 (1 topic)
+## MCR3U — Grade 11 (36 topics) ✅ Phase 2 Batch C complete
 
 | Unit | Status | Topic Boxes |
 |---|---|---|
-| 1 · Intro to Functions | ⬜ 0/6 | (legacy: Domain, Range & Inverses · Inverse Functions · Piecewise Functions) |
-| 2 · Equivalent Algebraic Expressions | ⬜ 0/5 | (legacy: Solving Rational Equations · Radical Equations) |
-| 3 · Quadratic Functions | ⬜ 0/6 | — |
-| 4 · Exponential Functions | ⬜ 0/6 | (legacy: Exponential Growth · Half-Life & Carbon Dating) |
-| 5 · Trigonometric Functions | ⬜ 0/6 | — |
-| **6 · Discrete Functions** | 🟡 2/5 | Ordinary Simple Annuities & Future Value *(migrated)* (Compound Interest Lab · Early vs Late) · (legacy: Arithmetic Sequences & Series · Mortgages & Amortization → next) |
-| Enriched | ⬜ 0/7 | — |
+| **1 · Intro to Functions** | ✅ 6/6 | Relations vs Functions (**Function Machine · Vending**) · Notation, Domain & Range *(migrated)* (Desmos) · Parent Functions (Desmos) · Transformations (Desmos) · Inverse Functions *(migrated)* (**Function Machine · Cipher**) · Piecewise Functions *(migrated)* (Desmos data plan) |
+| **2 · Equivalent Algebraic Expressions** | ✅ 5/5 | Simplifying Polynomial & Radical (Desmos) · Rational & Negative Exponents (Desmos piano) · Factoring & Factor Theorem (Desmos) · Operations on Rational Expressions (PhET Circuit Kit) · Rational Equations *(migrated)* (Desmos kayak) |
+| **3 · Quadratic Functions** | ✅ 5 boxes / 6 expectations | Max & Min / Completing the Square (**Quadratic Optimizer**) · Equations & Discriminant (Desmos) · Quadratic Inequalities (Desmos) · Modelling Quadratics (**Projectile Launch**) · Linear–Quadratic Systems (Desmos) |
+| **4 · Exponential Functions** | ✅ 6/6 | Exponent Laws (**Decay Lab · Doubling**) · Graphing Growth & Decay *(migrated)* (Desmos) · Half-Life & Doubling *(migrated)* (**Decay Lab · Caffeine / C-14**) · Solving with Common Bases (Desmos) · Transformations / Cooling (Desmos) · Intro to Logarithms (**Log Guessing Game**) |
+| **5 · Trigonometric Functions** | ✅ 6/6 | Standard Position & Special Triangles (**Unit Circle Lab · Dial**) · Exact Values & CAST (**Unit Circle Lab · Quiz**) · Ambiguous Case & 3D (**Triangle Lab · SSA**) · Identities (Desmos identity-or-fake) · Graphing Sine & Cosine (Desmos wave match) · Periodic Modelling (**Sinusoid Lab · Ferris / Tides**) |
+| **6 · Discrete Functions** | ✅ 4 boxes / 5 expectations | Recursive vs Explicit (Desmos dots) · Series, Sigma & Pascal *(migrated)* (**Money X-Ray · Salary**) · Annuities & Future Value *(migrated)* (Compound Interest Lab) · Loans & Mortgages *(migrated)* (**Money X-Ray · Mortgage**) |
+| Enriched | 🟡 4/7 | Radian Measure (**Unit Circle Lab · radians**) · Rates of Change (Desmos secant→tangent) · Fibonacci, φ & Binomial Theorem (Desmos ratio race) · Absolute Value Equations (Desmos V-graph) · *(contest math, logs beyond common bases, cubes/remainder theorem: later)* |
+
+New widgets in Batch C (6): Function Machine (vending / cipher), Decay Lab (caffeine / carbon-14 / doubling), Log Guessing Game, Unit Circle Lab (dial / exact-value quiz, degrees or radians), Sinusoid Lab (Ferris wheel / Bay of Fundy tides), Money X-Ray (mortgage amortization / salary series).
+
+Legacy "Radical Equations" was not migrated; it fits MHF4U/MCR3U enriched and is queued for Batch D.
 
 ## MHF4U — Grade 12 (0 topics, outlines live)
 
@@ -97,7 +101,7 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 ## Phase 2 plan (suggested batch order)
 1. ~~**Batch A, MTH1W finish**~~ ✅ done: 19 new topics, 7 new widgets.
 2. ~~**Batch B, MPM2D finish**~~ ✅ done: 18 new topics, 4 new widgets.
-3. **Batch C, MCR3U:** Units 1–5 + rest of 6 (~30). New widgets: *Ferris Wheel / Tide Sinusoid*, *Half-Life Explorer*.
+3. ~~**Batch C, MCR3U**~~ ✅ done: 35 new topics, 6 new widgets.
 4. **Batch D, MHF4U:** ~33 boxes. New widget: *Richter / Decibel Log Scale*.
 5. **Batch E, MCV4U:** ~27 boxes. New widgets: *Secant → Tangent Slope Lab*, *Box-Volume Optimizer*.
 6. **Batch F, MDM4U:** ~25 boxes. New widget: *Misleading Y-Axis Chart Manipulator*.
