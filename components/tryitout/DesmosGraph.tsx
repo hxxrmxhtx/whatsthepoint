@@ -6,7 +6,10 @@ import { useEffect, useRef, useState } from "react"
 import type { DesmosBounds, DesmosExpression } from "@/types/curriculum"
 
 // Desmos' public demo key (from the API docs). Replace with a school-issued key for production scale.
-const DESMOS_SRC = "https://www.desmos.com/api/v1.10/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"
+// Set NEXT_PUBLIC_DESMOS_API_KEY in Vercel (free key: https://www.desmos.com/my-api) to remove the "Trial Key" notice.
+// Falls back to Desmos's public demo key so graphs always load.
+const DESMOS_KEY = process.env.NEXT_PUBLIC_DESMOS_API_KEY || "dcb31709b452b1cf9dc26972add0fda6"
+const DESMOS_SRC = `https://www.desmos.com/api/v1.10/calculator.js?apiKey=${DESMOS_KEY}`
 
 /* Minimal typing of the slice of the Desmos API we use. */
 interface DesmosCalc {
