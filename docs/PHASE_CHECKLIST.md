@@ -1,0 +1,100 @@
+# What's the Point? — Phase 1 Complete · Unit-by-Unit Checklist
+
+**Status (Phase 1):** 7 courses · 48 units (all with PDF curriculum expectations) · **29 fully authored Topic Boxes** · 6 flagship widgets · `npm run build` ✅ (40 static pages) · `tsc --noEmit` ✅ · light/dark verified in browser ✅
+
+Legend: ✅ complete & live · 🟡 partially covered (some expectations live) · ⬜ outline only, next up in Phase 2
+
+Every ✅ topic passes the build-time quality gate (`lib/validate.ts`): 3–4 hooks, ≥ 2 KaTeX-valid formulas, ≥ 3 key ideas, a numeric civilian scenario, ≥ 3 career cards, ≥ 3 solution steps, 2–5 Try It Out challenges, valid Desmos bounds.
+
+---
+
+## MTH1W — Grade 9 (12 topics)
+
+| Unit | Status | Topic Boxes (Try It Out mode) |
+|---|---|---|
+| **1 · Number** | ✅ 4/4 expectations | Rational Numbers & Order of Operations (PhET Number Line: Operations) · Exponents & Exponent Laws (Desmos) · Percentages, Ratios & Unit Rates (PhET Unit Rates) · Scientific Notation, Estimation & Square Roots (Probability Lab: Password) |
+| **2 · Algebra (incl. Coding)** | ✅ 7/7 | Algebraic Expressions & Like Terms (PhET Expression Exchange) · Polynomial Operations & Distributive Property (PhET Area Model Algebra) · Solving Multi-Step Linear Equations *(migrated)* (PhET Equality Explorer) · Linear Inequalities (Break-Even Simulator) · Linear vs Non-Linear Relations (Compound Interest Lab) · Slope, Rate of Change & y = mx + b *(migrated)* (Desmos) · Coding, Algorithms & Flowcharts (Blockly Games Maze) |
+| 3 · Data | ⬜ 0/6 | — |
+| 4 · Geometry & Measurement | ⬜ 0/6 | (legacy: Pythagorean Theorem → migrate here) |
+| **5 · Financial Literacy** | 🟡 1/5 | Simple vs Compound Interest (Compound Interest Lab) |
+| Enriched / Extension | ⬜ 0/5 | — |
+
+## MPM2D — Grade 10 (11 topics)
+
+| Unit | Status | Topic Boxes |
+|---|---|---|
+| **1 · Linear Systems** | ✅ 4/4 | Equations of Lines: 3 Forms (Desmos) · Solving Linear Systems *(migrated)* (Desmos) · Special Cases: Parallel & Coincident (Desmos) · Systems in Context: Break-Even, Mixtures & Motion (Break-Even Simulator) |
+| **2 · Analytic Geometry** | ✅ 6/6 | Distance Between Two Points *(migrated)* (Battleship · Sonar) · Midpoint (Battleship · Spotters) · Parallel & Perpendicular Slopes (Desmos, 1:1 axes) · Verifying Properties of Shapes (GeoGebra) · Equations of Circles *(migrated)* (Desmos, 1:1 axes) · Medians, Altitudes & Perpendicular Bisectors (Desmos, draggable triangle) |
+| 3 · Quadratic Algebra | ⬜ 0/4 | — |
+| 4 · Quadratic Relations | ⬜ 0/7 | (legacy: Quadratics & Revenue Optimization) |
+| **5 · Trigonometry** | 🟡 2/6 | Primary Trig Ratios & Angles of Elevation (Clinometer) · (legacy: Sine & Cosine Laws → next) |
+| Enriched | ⬜ 0/6 | (legacy: Circle Geometry Theorems) |
+
+## MCR3U — Grade 11 (1 topic)
+
+| Unit | Status | Topic Boxes |
+|---|---|---|
+| 1 · Intro to Functions | ⬜ 0/6 | (legacy: Domain, Range & Inverses · Inverse Functions · Piecewise Functions) |
+| 2 · Equivalent Algebraic Expressions | ⬜ 0/5 | (legacy: Solving Rational Equations · Radical Equations) |
+| 3 · Quadratic Functions | ⬜ 0/6 | — |
+| 4 · Exponential Functions | ⬜ 0/6 | (legacy: Exponential Growth · Half-Life & Carbon Dating) |
+| 5 · Trigonometric Functions | ⬜ 0/6 | — |
+| **6 · Discrete Functions** | 🟡 2/5 | Ordinary Simple Annuities & Future Value *(migrated)* (Compound Interest Lab · Early vs Late) · (legacy: Arithmetic Sequences & Series · Mortgages & Amortization → next) |
+| Enriched | ⬜ 0/7 | — |
+
+## MHF4U — Grade 12 (0 topics, outlines live)
+
+| Unit | Status | Legacy topics to migrate |
+|---|---|---|
+| 1 · Characteristics of Functions | ⬜ 0/4 | — |
+| 2 · Polynomial Functions | ⬜ 0/6 | Polynomial & Rational Functions · Remainder & Factor Theorems |
+| 3 · Rational Functions | ⬜ 0/5 | — |
+| 4 · Trigonometric Functions | ⬜ 0/8 | Radian Measure · Compound & Double Angle · Reciprocal Trig Ratios |
+| 5 · Exponential & Logarithmic | ⬜ 0/6 | Logarithmic Scales · Natural Log & e |
+| 6 · Combining Functions & Rates | ⬜ 0/4 | — |
+| Enriched | ⬜ 0/7 | Matrices & Data Arrays |
+
+## MCV4U — Grade 12 (1 topic)
+
+| Unit | Status | Topic Boxes / legacy |
+|---|---|---|
+| 1 · Rate of Change & Limits | ⬜ 0/5 | Limits to Infinity & Asymptotes |
+| 2 · Derivatives & Rules | ⬜ 0/5 | Derivatives & Marginal Rates · Chain Rule · Product & Quotient · Implicit Differentiation |
+| 3 · Applications of Derivatives | ⬜ 0/6 | Curve Sketching & Second Derivatives |
+| **4 · Vectors** | 🟡 3/6 | Vector Addition, Components & Resultants (Crosswind Sim) · (legacy: Cross Product & Torque → next) |
+| 5 · Lines & Planes in 3D | ⬜ 0/5 | — |
+| Enriched / AP | ⬜ 0/8 | Integration & Area Under a Curve |
+
+## MDM4U — Grade 12 (4 topics)
+
+| Unit | Status | Topic Boxes |
+|---|---|---|
+| **1 · Counting & Combinatorics** | 🟡 2/5 | Fundamental Counting Principle & Permutations *(migrated)* (Probability Lab · Password) |
+| **2 · Probability** | 🟡 3/6 | Conditional Probability & Monty Hall (Probability Lab · Monty Hall) |
+| 3 · Data Collection | ⬜ 0/4 | — |
+| 4 · One-Variable Statistics | ⬜ 0/5 | Standard Deviation & Variance |
+| 5 · Two-Variable Statistics | ⬜ 0/6 | Linear Regression & Correlation (r) |
+| **6 · Probability Distributions** | 🟡 4/6 | Binomial → Normal Approximation (Probability Lab · Galton) · (legacy: Confidence Intervals → next) |
+| 7 · Culminating Investigation | ⬜ 0/3 | — |
+| **Enriched / AP Stats** | 🟡 1/7 | Monte Carlo Simulation *(Enriched)* (Seeing Theory) |
+
+## General Foundations (0 topics, 8 strand outlines live)
+
+Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement · Calculus Tools · Data & Probability · Financial Literacy · Mathematical Processes. Legacy "General 9–12" topics are being **re-homed into their proper course units** (see the columns above) instead of living in a flat General bucket.
+
+---
+
+## Legacy migration map (39 live-site topics)
+
+**Migrated & expanded in Phase 1 (6 → 8 boxes):** Linear Relations & Constant Rates · Solving Multi-Step Linear Equations · Solving Systems Algebraically · Distance, Midpoints & Circles (→ split into Distance, Midpoint, Circles) · Permutations & Combinations · Annuities & Present Value.
+
+**Queued for Phase 2 (re-authored to the new schema, not copied):** all remaining legacy topics, listed beside their target units above.
+
+## Phase 2 plan (suggested batch order)
+1. **Batch A, MTH1W finish:** Unit 3 Data (6), Unit 4 Geometry (6), Unit 5 Finance (4 more), Enriched (3–5).
+2. **Batch B, MPM2D finish:** Units 3–4 Quadratics (11), Unit 5 Trig (4 more), Enriched (3–4). New widget: *Projectile Launch Challenge*.
+3. **Batch C, MCR3U:** Units 1–5 + rest of 6 (~30). New widgets: *Ferris Wheel / Tide Sinusoid*, *Half-Life Explorer*.
+4. **Batch D, MHF4U:** ~33 boxes. New widget: *Richter / Decibel Log Scale*.
+5. **Batch E, MCV4U:** ~27 boxes. New widgets: *Secant → Tangent Slope Lab*, *Box-Volume Optimizer*.
+6. **Batch F, MDM4U:** ~25 boxes. New widget: *Misleading Y-Axis Chart Manipulator*.
+7. **Batch G, General Foundations:** ~15 cross-course hubs.

@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+/*
+ * Class-based dark mode that matches <html class="dark"> itself AND every descendant.
+ * (The old `&:is(.dark *)` variant skipped the root element.)
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ */
+/*  Semantic tokens — LIGHT                                            */
+/* ------------------------------------------------------------------ */
+:root {
+  color-scheme: light;
+
+  --background: #f6f7f9;
+  --foreground: #0b1220;
+  --card: #ffffff;
+  --card-foreground: #0b1220;
+  --elevated: #ffffff;
+  --muted: #eef1f5;
+  --muted-foreground: #475263;
+  --border: #d9dee6;
+  --border-strong: #b9c1cd;
+  --ring: #059669;
+
+  --primary: #047857;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e7f8f0;
+
+  --danger: #b91c1c;
+  --success: #047857;
+  --warning: #b45309;
+
+  /* Six section accents (text-safe on card) */
+  --sec-why: #b45309;
+  --sec-core: #0369a1;
+  --sec-life: #be123c;
+  --sec-career: #6d28d9;
+  --sec-action: #047857;
+  --sec-try: #c2410c;
+
+  /* Course accents */
+  --c-mth1w: #047857;
+  --c-mpm2d: #0369a1;
+  --c-mcr3u: #6d28d9;
+  --c-mhf4u: #be123c;
+  --c-mcv4u: #b45309;
+  --c-mdm4u: #4338ca;
+  --c-general: #334155;
+
+  /* Data-viz / widget palette */
+  --viz-1: #0369a1;
+  --viz-2: #c2410c;
+  --viz-3: #047857;
+  --viz-4: #7c3aed;
+  --viz-5: #be123c;
+  --viz-grid: #e3e7ee;
+  --viz-axis: #64748b;
+  --viz-surface: #f8fafc;
+  --viz-sky: #e0f2fe;
+  --viz-ground: #d1fae5;
+  --viz-water: #bfdbfe;
+
+  --math-bg: #f1f6fb;
+  --shadow-color: 220 30% 20%;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Semantic tokens — DARK                                             */
+/* ------------------------------------------------------------------ */
+.dark {
+  color-scheme: dark;
+
+  --background: #0b0d10;
+  --foreground: #f2f4f7;
+  --card: #13161b;
+  --card-foreground: #f2f4f7;
+  --elevated: #1a1e25;
+  --muted: #1b2028;
+  --muted-foreground: #a6afbd;
+  --border: #272d37;
+  --border-strong: #3a4250;
+  --ring: #34d399;
+
+  --primary: #34d399;
+  --primary-foreground: #04231a;
+  --primary-soft: rgb(52 211 153 / 0.12);
+
+  --danger: #f87171;
+  --success: #34d399;
+  --warning: #fbbf24;
+
+  --sec-why: #fbbf24;
+  --sec-core: #38bdf8;
+  --sec-life: #fb7185;
+  --sec-career: #a78bfa;
+  --sec-action: #34d399;
+  --sec-try: #fb923c;
+
+  --c-mth1w: #34d399;
+  --c-mpm2d: #38bdf8;
+  --c-mcr3u: #a78bfa;
+  --c-mhf4u: #fb7185;
+  --c-mcv4u: #fbbf24;
+  --c-mdm4u: #818cf8;
+  --c-general: #cbd5e1;
+
+  --viz-1: #38bdf8;
+  --viz-2: #fb923c;
+  --viz-3: #34d399;
+  --viz-4: #a78bfa;
+  --viz-5: #fb7185;
+  --viz-grid: #252b35;
+  --viz-axis: #8b95a5;
+  --viz-surface: #0f1217;
+  --viz-sky: #0c1a2b;
+  --viz-ground: #0e2a20;
+  --viz-water: #0f2742;
+
+  --math-bg: #0f1a24;
+  --shadow-color: 0 0% 0%;
+}
+
+/* Per-course accent, set with data-course="mpm2d" etc. */
+[data-course="mth1w"] { --course: var(--c-mth1w); }
+[data-course="mpm2d"] { --course: var(--c-mpm2d); }
+[data-course="mcr3u"] { --course: var(--c-mcr3u); }
+[data-course="mhf4u"] { --course: var(--c-mhf4u); }
+[data-course="mcv4u"] { --course: var(--c-mcv4u); }
+[data-course="mdm4u"] { --course: var(--c-mdm4u); }
+[data-course="general"] { --course: var(--c-general); }
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-elevated: var(--elevated);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-math: var(--math-bg);
+
+  --color-sec-why: var(--sec-why);
+  --color-sec-core: var(--sec-core);
+  --color-sec-life: var(--sec-life);
+  --color-sec-career: var(--sec-career);
+  --color-sec-action: var(--sec-action);
+  --color-sec-try: var(--sec-try);
+
+  --color-course: var(--course, var(--primary));
+
+  --color-viz-1: var(--viz-1);
+  --color-viz-2: var(--viz-2);
+  --color-viz-3: var(--viz-3);
+  --color-viz-4: var(--viz-4);
+  --color-viz-5: var(--viz-5);
+  --color-viz-grid: var(--viz-grid);
+  --color-viz-axis: var(--viz-axis);
+  --color-viz-surface: var(--viz-surface);
+  --color-viz-sky: var(--viz-sky);
+  --color-viz-ground: var(--viz-ground);
+  --color-viz-water: var(--viz-water);
+
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 8rem;
+  }
+  /* Projector mode: bigger type for the back row. */
+  html[data-projector="on"] {
+    font-size: 118%;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 30%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  input[type="range"] {
+    accent-color: var(--primary);
+  }
+}
+
+@layer components {
+  /* Soft tinted panel using any accent variable */
+  .tint {
+    background: color-mix(in oklab, var(--tint, var(--primary)) 10%, var(--card));
+    border-color: color-mix(in oklab, var(--tint, var(--primary)) 28%, var(--border));
+  }
+  .tint-strong {
+    background: color-mix(in oklab, var(--tint, var(--primary)) 18%, var(--card));
+  }
+  .card-shadow {
+    box-shadow:
+      0 1px 2px hsl(var(--shadow-color) / 0.06),
+      0 4px 16px -6px hsl(var(--shadow-color) / 0.12);
+  }
+  .dark .card-shadow {
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset;
+  }
+  /* KaTeX inherits currentColor so it works in both themes */
+  .katex {
+    font-size: 1.08em;
+  }
+  .katex-display {
+    margin: 0.25rem 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.25rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
