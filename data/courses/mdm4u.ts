@@ -1,7 +1,11 @@
 import type { Course } from "../../types/curriculum"
 import { mdm4uUnit1Topics } from "../topics/mdm4u/unit-1-counting"
 import { mdm4uUnit2Topics } from "../topics/mdm4u/unit-2-probability"
+import { mdm4uUnit3Topics } from "../topics/mdm4u/unit-3-data-collection"
+import { mdm4uUnit4Topics } from "../topics/mdm4u/unit-4-one-variable"
+import { mdm4uUnit5Topics } from "../topics/mdm4u/unit-5-two-variable"
 import { mdm4uUnit6Topics } from "../topics/mdm4u/unit-6-distributions"
+import { mdm4uUnit7Topics } from "../topics/mdm4u/unit-7-culminating"
 import { mdm4uEnrichedTopics } from "../topics/mdm4u/enriched"
 
 export const mdm4u: Course = {
@@ -56,7 +60,7 @@ export const mdm4u: Course = {
         "Data types: categorical, discrete, continuous; primary vs secondary sources",
         "Spotting misuse of data and statistics in media",
       ],
-      topics: [],
+      topics: mdm4uUnit3Topics,
     },
     {
       id: "mdm4u-u4",
@@ -71,7 +75,7 @@ export const mdm4u: Course = {
         "z-scores; outlier detection",
         "Shape of distributions, skewness",
       ],
-      topics: [],
+      topics: mdm4uUnit4Topics,
     },
     {
       id: "mdm4u-u5",
@@ -87,7 +91,7 @@ export const mdm4u: Course = {
         "Cause-and-effect vs correlation; lurking variables; extrapolation",
         "Non-linear regression (technology)",
       ],
-      topics: [],
+      topics: mdm4uUnit5Topics,
     },
     {
       id: "mdm4u-u6",
@@ -116,7 +120,7 @@ export const mdm4u: Course = {
         "Using spreadsheets, Fathom/TinkerPlots, Desmos, Python, or R",
         "Communicating findings with graphs and written conclusions",
       ],
-      topics: [],
+      topics: mdm4uUnit7Topics,
     },
     {
       id: "mdm4u-enriched",

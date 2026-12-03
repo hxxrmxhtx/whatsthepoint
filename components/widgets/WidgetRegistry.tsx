@@ -155,6 +155,26 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Vector Product Lab",
     component: dynamic(() => import("./VectorProductLab"), { ssr: false, loading: Loading }),
   },
+  "counting-lab": {
+    name: "Counting Lab: Anagrams · Grid Routes · Lottery Odds",
+    component: dynamic(() => import("./CountingLab"), { ssr: false, loading: Loading }),
+  },
+  "fair-game-lab": {
+    name: "Expected Value Lab: Fun-Fair Wheel · Phone Insurance",
+    component: dynamic(() => import("./FairGameLab"), { ssr: false, loading: Loading }),
+  },
+  "spread-lab": {
+    name: "Spread Lab: Standard Deviation · Histogram & Box Plot",
+    component: dynamic(() => import("./SpreadLab"), { ssr: false, loading: Loading }),
+  },
+  "normal-lab": {
+    name: "Normal Lab: Areas · z-Scores · Confidence Intervals · CLT",
+    component: dynamic(() => import("./NormalLab"), { ssr: false, loading: Loading }),
+  },
+  "regression-lab": {
+    name: "Regression Lab: Guess r · Fit the Line",
+    component: dynamic(() => import("./RegressionLab"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

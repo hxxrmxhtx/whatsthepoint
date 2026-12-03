@@ -114,6 +114,11 @@ export type WidgetId =
   | "optimization-studio"
   | "motion-lab"
   | "vector-product-lab"
+  | "counting-lab"
+  | "fair-game-lab"
+  | "spread-lab"
+  | "normal-lab"
+  | "regression-lab"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -135,7 +140,7 @@ export interface WidgetConfigMap {
   "trig-height-clinometer": { mode?: "elevation" | "depression"; targetName?: string }
   "vector-crosswind-sim": { windSpeed?: number; windFromDeg?: number; airspeed?: number }
   "probability-lab": { startTab?: "monty" | "galton" | "password" }
-  "poll-rigging-lab": { sampleSize?: number }
+  "poll-rigging-lab": { sampleSize?: number; startTab?: "sample" | "wording" }
   "chart-truth-lab": { startTab?: "axis" | "type" }
   "mean-median-lab": { startTab?: "salaries" | "grades" }
   "dice-experiment-lab": { startTab?: "mystery" | "sums" }
@@ -163,6 +168,11 @@ export interface WidgetConfigMap {
   "optimization-studio": { startTab?: "box" | "pipeline" }
   "motion-lab": { preset?: "car" | "ball" | "spring" }
   "vector-product-lab": { startTab?: "dot" | "cross" }
+  "counting-lab": { startTab?: "anagram" | "grid" | "lottery" }
+  "fair-game-lab": { startTab?: "carnival" | "insurance" }
+  "spread-lab": { startTab?: "deviation" | "boxplot" }
+  "normal-lab": { startTab?: "area" | "compare" | "ci" | "clt" }
+  "regression-lab": { startTab?: "guess" | "fit"; dataset?: "study" | "icecream" | "car" }
 }
 
 export type WidgetTryItOut = {
@@ -190,6 +200,11 @@ export type ActivityProvider =
   | "FCAC (Canada.ca)"
   | "Bank of Canada"
   | "Euclidea"
+  | "Rossman/Chance Applets"
+  | "Gapminder"
+  | "Our World in Data"
+  | "Mathigon"
+  | "Explained Visually"
 
 export interface CuratedActivityTryItOut {
   mode: "curated-activity"

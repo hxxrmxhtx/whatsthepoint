@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react"
 import type { WidgetConfigMap } from "@/types/curriculum"
 import { cn } from "@/lib/utils"
-import { Btn, Feedback, Slider, Stat } from "./primitives"
+import { Btn, Feedback, Segmented, Slider, Stat } from "./primitives"
 
 /** Deterministic PRNG so the "true" population is the same for every visitor. */
 function mulberry32(seed: number) {
@@ -49,7 +49,7 @@ function sampleIdx(rand: () => number, pool: number[], n: number) {
   return a.slice(0, Math.min(n, a.length))
 }
 
-export default function PollRiggingLab(cfg: WidgetConfigMap["poll-rigging-lab"]) {
+function SampleLab({ sampleSize }: { sampleSize?: number }) {
   const population = useMemo(() => {
     const rand = mulberry32(2026)
     return Array.from({ length: SIDE * SIDE }, (_, i) => {
@@ -59,7 +59,7 @@ export default function PollRiggingLab(cfg: WidgetConfigMap["poll-rigging-lab"])
   }, [])
   const truePct = (population.filter(Boolean).length / population.length) * 100
 
-  const [n, setN] = useState(cfg.sampleSize ?? 40)
+  const [n, setN] = useState(sampleSize ?? 40)
   const [method, setMethod] = useState<Method>("arena")
   const [picked, setPicked] = useState<number[]>([])
   const [history, setHistory] = useState<{ method: Method; pct: number }[]>([])
@@ -208,6 +208,156 @@ export default function PollRiggingLab(cfg: WidgetConfigMap["poll-rigging-lab"])
             : `Off by ${Math.abs(err).toFixed(0)} points. A bigger sample won't fix this: the method itself only hears one kind of voice. That's bias.`}
         </Feedback>
       )}
+    </div>
+  )
+}
+
+/* ---------------- Question-wording & response-bias lab ---------------- */
+
+const WORDINGS: { id: string; text: string; kind: string; p: number; note: string }[] = [
+  {
+    id: "neutral",
+    text: "Should the school day start at 8:30 or at 9:30?",
+    kind: "Neutral",
+    p: 0.52,
+    note: "Both options named, no reasons given, no emotional words. This is the closest you'll get to the students' real opinion.",
+  },
+  {
+    id: "lead-yes",
+    text: "Sleep doctors say teens need more rest. Should school start later, at 9:30?",
+    kind: "Leading (pushes yes)",
+    p: 0.74,
+    note: "The opening sentence hands students a reason to say yes before they answer.",
+  },
+  {
+    id: "lead-no",
+    text: "Should school start at 9:30, even if it means finishing after 4:00 and cutting into jobs and practices?",
+    kind: "Leading (pushes no)",
+    p: 0.31,
+    note: "Only the costs are mentioned, so support collapses.",
+  },
+  {
+    id: "loaded",
+    text: "Should the school force students to stay until 4:30 every day?",
+    kind: "Loaded words",
+    p: 0.18,
+    note: "“Force” describes the same 9:30 start in a way built to sound bad.",
+  },
+  {
+    id: "double",
+    text: "Should school start later and have shorter lunches?",
+    kind: "Double-barrelled",
+    p: 0.38,
+    note: "Two questions in one. A “no” could mean no to either part, so the result can't be interpreted.",
+  },
+]
+
+const ASKERS: { id: string; label: string; p: number; note: string }[] = [
+  { id: "anon", label: "Anonymous online form", p: 0.41, note: "No one can link the answer to the student, so honest answers are safe." },
+  { id: "class", label: "Hands up in class", p: 0.22, note: "Classmates can see you. Many students who did cheat keep their hand down." },
+  { id: "principal", label: "Asked face to face by the principal", p: 0.07, note: "Admitting it to the person who hands out consequences? Almost nobody does." },
+]
+
+function binomialDraw(n: number, p: number) {
+  let k = 0
+  for (let i = 0; i < n; i++) if (Math.random() < p) k++
+  return k
+}
+
+function WordingLab() {
+  const [w, setW] = useState("neutral")
+  const [a, setA] = useState("anon")
+  const [n, setN] = useState(200)
+  const [res, setRes] = useState<Record<string, number>>({})
+  const word = WORDINGS.find((x) => x.id === w)!
+  const ask = ASKERS.find((x) => x.id === a)!
+  const runW = () => setRes((r) => ({ ...r, ["w-" + w]: (binomialDraw(n, word.p) / n) * 100 }))
+  const runA = () => setRes((r) => ({ ...r, ["a-" + a]: (binomialDraw(n, ask.p) / n) * 100 }))
+  const bar = (pct: number | undefined, tone: string) => (
+    <div className="h-3 w-full overflow-hidden rounded-full bg-muted">
+      <div className="h-full rounded-full transition-all" style={{ width: `${pct ?? 0}%`, background: tone }} />
+    </div>
+  )
+  return (
+    <div className="space-y-5">
+      <div className="space-y-3 rounded-xl border border-border bg-card p-3">
+        <p className="text-sm font-semibold text-foreground">Part 1 · Same topic, different wording</p>
+        <p className="text-sm text-muted-foreground">
+          The student council wants to know if students want a later start time. Pick a wording and survey {n} students, then compare every wording you tried.
+        </p>
+        <div className="grid gap-2" role="radiogroup" aria-label="Question wording">
+          {WORDINGS.map((x) => (
+            <button
+              key={x.id}
+              type="button"
+              role="radio"
+              aria-checked={w === x.id}
+              onClick={() => setW(x.id)}
+              className={cn(
+                "rounded-lg border px-3 py-2 text-left text-sm transition-colors",
+                w === x.id ? "border-primary bg-primary-soft text-foreground" : "border-border bg-card text-muted-foreground hover:text-foreground",
+              )}
+            >
+              <span className="text-foreground">“{x.text}”</span>
+              <span className="ml-2 whitespace-nowrap rounded-full bg-muted px-2 py-0.5 text-[11px] font-bold text-muted-foreground">{x.kind}</span>
+            </button>
+          ))}
+        </div>
+        <Slider id="poll-wn" label="Students surveyed" value={n} min={20} max={500} step={20} onChange={setN} />
+        <Btn onClick={runW}>Run this survey</Btn>
+        <div className="space-y-1.5">
+          {WORDINGS.map((x) => (
+            <div key={x.id} className="grid grid-cols-[9.5rem_1fr_3.5rem] items-center gap-2 text-xs">
+              <span className="font-semibold text-muted-foreground">{x.kind}</span>
+              {bar(res["w-" + x.id], x.id === "neutral" ? "var(--viz-3)" : "var(--viz-2)")}
+              <span className="text-right font-mono tabular-nums text-foreground">{res["w-" + x.id] === undefined ? "—" : `${res["w-" + x.id].toFixed(0)}% yes`}</span>
+            </div>
+          ))}
+        </div>
+        {res["w-" + w] !== undefined && <Feedback tone={w === "neutral" ? "good" : "bad"}>{word.note}</Feedback>}
+      </div>
+
+      <div className="space-y-3 rounded-xl border border-border bg-card p-3">
+        <p className="text-sm font-semibold text-foreground">Part 2 · Same question, different asker (response bias)</p>
+        <p className="text-sm text-muted-foreground">
+          Question: <strong className="text-foreground">“Have you ever copied homework?”</strong> In this simulated school, 41% of students really have. Watch what happens when
+          answering honestly feels risky.
+        </p>
+        <Segmented label="Who is asking" value={a} onChange={setA} options={ASKERS.map((x) => ({ value: x.id, label: x.label }))} />
+        <p className="text-sm text-muted-foreground">{ask.note}</p>
+        <Btn onClick={runA}>Ask {n} students</Btn>
+        <div className="space-y-1.5">
+          {ASKERS.map((x) => (
+            <div key={x.id} className="grid grid-cols-[9.5rem_1fr_3.5rem] items-center gap-2 text-xs">
+              <span className="font-semibold text-muted-foreground">{x.label}</span>
+              {bar(res["a-" + x.id], x.id === "anon" ? "var(--viz-3)" : "var(--viz-2)")}
+              <span className="text-right font-mono tabular-nums text-foreground">{res["a-" + x.id] === undefined ? "—" : `${res["a-" + x.id].toFixed(0)}%`}</span>
+            </div>
+          ))}
+        </div>
+        <div className="grid grid-cols-2 gap-2">
+          <Stat label="Truth" value="41%" tone="accent" />
+          <Stat label="This method says" value={res["a-" + a] === undefined ? "—" : `${res["a-" + a].toFixed(0)}%`} tone={res["a-" + a] === undefined ? "default" : a === "anon" ? "good" : "bad"} />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default function PollRiggingLab(cfg: WidgetConfigMap["poll-rigging-lab"]) {
+  const [tab, setTab] = useState<"sample" | "wording">(cfg.startTab ?? "sample")
+  return (
+    <div className="space-y-4">
+      <Segmented
+        label="Bias lab"
+        value={tab}
+        onChange={setTab}
+        options={[
+          { value: "sample", label: "Sampling methods" },
+          { value: "wording", label: "Question wording & response bias" },
+        ]}
+      />
+      {tab === "sample" ? <SampleLab sampleSize={cfg.sampleSize} /> : <WordingLab />}
     </div>
   )
 }

@@ -71,6 +71,7 @@ function Mystery() {
     setGuess(null)
   }
   const sixPct = total ? (counts[5] / total) * 100 : 0
+  const chi = total ? counts.reduce((a, c) => a + (c - total / 6) ** 2 / (total / 6), 0) : 0
 
   return (
     <div className="space-y-4">
@@ -96,6 +97,35 @@ function Mystery() {
         <Stat label="Sixes" value={counts[5].toLocaleString("en-CA")} />
         <Stat label="Experimental P(6)" value={total ? `${sixPct.toFixed(1)}%` : "—"} tone="accent" sub="fair die: 16.7%" />
       </div>
+      {total > 0 && (
+        <div className="overflow-x-auto rounded-xl border border-border bg-card p-3">
+          <p className="mb-1 text-xs font-bold uppercase tracking-wider text-muted-foreground">Chi-square check (expected {(total / 6).toFixed(1)} per face if fair)</p>
+          <table className="w-full text-sm">
+            <tbody className="font-mono tabular-nums">
+              <tr>
+                <th className="pr-2 text-left text-xs font-semibold text-muted-foreground">Face</th>
+                {counts.map((_, i) => (
+                  <td key={i} className="text-right text-foreground">{i + 1}</td>
+                ))}
+              </tr>
+              <tr className="border-t border-border">
+                <th className="pr-2 text-left text-xs font-semibold text-muted-foreground">Observed</th>
+                {counts.map((c, i) => (
+                  <td key={i} className="text-right text-foreground">{c}</td>
+                ))}
+              </tr>
+            </tbody>
+          </table>
+          <p className="mt-2 text-sm text-foreground">
+            χ² = Σ (O − E)² ÷ E = <strong className="font-mono">{chi.toFixed(2)}</strong> with 5 degrees of freedom.{" "}
+            {total < 30
+              ? "Roll at least 30 times (5+ expected per face) before trusting the test."
+              : chi > 11.07
+                ? "That's above the 5% critical value 11.07: strong evidence the die is not fair."
+                : "That's below the 5% critical value 11.07: not enough evidence to call the die unfair."}
+          </p>
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2">
         <span className="text-sm font-semibold text-foreground">Your verdict:</span>
         <Btn variant="secondary" onClick={() => setGuess("fair")} disabled={!total}>
