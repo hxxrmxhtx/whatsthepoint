@@ -1,4 +1,8 @@
 import type { Course } from "../../types/curriculum"
+import { generalAlgebraTopics, generalNumberTopics } from "../topics/general/number-algebra"
+import { generalFunctionsTopics, generalGeometryTopics } from "../topics/general/functions-geometry"
+import { generalCalculusTopics, generalDataTopics } from "../topics/general/calculus-data"
+import { generalFinanceTopics, generalThinkingTopics } from "../topics/general/finance-thinking"
 
 export const general: Course = {
   id: "general",
@@ -23,7 +27,7 @@ export const general: Course = {
         "Factors, multiples, GCF/LCM, prime factorization, divisibility rules",
         "Absolute value; inequalities and interval notation; sets and logic basics",
       ],
-      topics: [],
+      topics: generalNumberTopics,
     },
     {
       id: "general-algebra",
@@ -39,7 +43,7 @@ export const general: Course = {
         "Completing the square; quadratic formula; polynomial division and theorems",
         "Rational expressions: simplifying and operating; partial fractions",
       ],
-      topics: [],
+      topics: generalAlgebraTopics,
     },
     {
       id: "general-functions",
@@ -55,7 +59,7 @@ export const general: Course = {
         "Slope and rate of change; tangent lines; average vs instantaneous rate",
         "Sequences and series; modelling with functions",
       ],
-      topics: [],
+      topics: generalFunctionsTopics,
     },
     {
       id: "general-geometry",
@@ -71,7 +75,7 @@ export const general: Course = {
         "Right-triangle trig, sine/cosine laws, radian measure, unit circle, identities",
         "Vectors, dot/cross products, lines and planes in 3D",
       ],
-      topics: [],
+      topics: generalGeometryTopics,
     },
     {
       id: "general-calculus",
@@ -84,7 +88,7 @@ export const general: Course = {
         "Curve sketching, optimization, related rates, motion analysis",
         "(Enriched) Integration and its applications; differential equations; series",
       ],
-      topics: [],
+      topics: generalCalculusTopics,
     },
     {
       id: "general-data",
@@ -99,7 +103,7 @@ export const general: Course = {
         "Counting, probability rules, conditional probability, expected value",
         "Binomial and normal distributions; (enriched) confidence intervals and hypothesis tests",
       ],
-      topics: [],
+      topics: generalDataTopics,
     },
     {
       id: "general-finance",
@@ -112,7 +116,7 @@ export const general: Course = {
         "Budgeting, borrowing, credit, annuities, loans, mortgages",
         "Exponential growth/decay in finance; appreciation and depreciation",
       ],
-      topics: [],
+      topics: generalFinanceTopics,
     },
     {
       id: "general-thinking",
@@ -130,7 +134,7 @@ export const general: Course = {
         "Algorithmic and computational thinking: loops, conditionals, flowcharts",
         "Estimation and checking answers for reasonableness; error analysis",
       ],
-      topics: [],
+      topics: generalThinkingTopics,
     },
   ],
 }

@@ -175,6 +175,38 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Regression Lab: Guess r · Fit the Line",
     component: dynamic(() => import("./RegressionLab"), { ssr: false, loading: Loading }),
   },
+  "number-sense-lab": {
+    name: "Number Sense Lab: Order of Operations · Estimation · Units",
+    component: dynamic(() => import("./NumberSenseLab"), { ssr: false, loading: Loading }),
+  },
+  "algebra-lab": {
+    name: "Algebra Lab: Formula Rearranger · Myth Buster",
+    component: dynamic(() => import("./AlgebraLab"), { ssr: false, loading: Loading }),
+  },
+  "representation-lab": {
+    name: "Function Rosetta Stone: Words · Table · Graph · Equation",
+    component: dynamic(() => import("./RepresentationLab"), { ssr: false, loading: Loading }),
+  },
+  "scale-factor-lab": {
+    name: "Scale Factor Lab: Giant Statue · Pizza Deal",
+    component: dynamic(() => import("./ScaleFactorLab"), { ssr: false, loading: Loading }),
+  },
+  "accumulation-tank": {
+    name: "Rate vs Accumulation Tank",
+    component: dynamic(() => import("./AccumulationTank"), { ssr: false, loading: Loading }),
+  },
+  "media-literacy-lab": {
+    name: "Media Literacy Lab: Headline Flaws · Coin-Flip Gurus",
+    component: dynamic(() => import("./MediaLiteracyLab"), { ssr: false, loading: Loading }),
+  },
+  "fee-detective": {
+    name: "Borrowing Lab: Credit Cards · Hidden Fees",
+    component: dynamic(() => import("./FeeDetective"), { ssr: false, loading: Loading }),
+  },
+  "reasoning-lab": {
+    name: "Reasoning Lab: Conjectures · Be the Teacher",
+    component: dynamic(() => import("./ReasoningLab"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {

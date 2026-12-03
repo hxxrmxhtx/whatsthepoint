@@ -119,6 +119,14 @@ export type WidgetId =
   | "spread-lab"
   | "normal-lab"
   | "regression-lab"
+  | "number-sense-lab"
+  | "algebra-lab"
+  | "representation-lab"
+  | "scale-factor-lab"
+  | "accumulation-tank"
+  | "media-literacy-lab"
+  | "fee-detective"
+  | "reasoning-lab"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -173,6 +181,14 @@ export interface WidgetConfigMap {
   "spread-lab": { startTab?: "deviation" | "boxplot" }
   "normal-lab": { startTab?: "area" | "compare" | "ci" | "clt" }
   "regression-lab": { startTab?: "guess" | "fit"; dataset?: "study" | "icecream" | "car" }
+  "number-sense-lab": { startTab?: "bedmas" | "buzzer" | "units" }
+  "algebra-lab": { startTab?: "rearrange" | "myths" }
+  "representation-lab": { story?: "plan" | "ball" | "savings" | "coffee" }
+  "scale-factor-lab": { startTab?: "statue" | "pizza" }
+  "accumulation-tank": { start?: number }
+  "media-literacy-lab": { startTab?: "headlines" | "gurus" }
+  "fee-detective": { startTab?: "card" | "fees" }
+  "reasoning-lab": { startTab?: "conjecture" | "marker" }
 }
 
 export type WidgetTryItOut = {
