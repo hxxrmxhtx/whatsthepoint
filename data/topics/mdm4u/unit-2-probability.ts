@@ -425,7 +425,7 @@ const unit2: Topic[] = [
       ],
       expressions: [
         { id: "L", latex: "L=\\left[\\left(n,1-\\prod_{k=0}^{n-1}\\frac{365-k}{365}\\right)\\operatorname{for}n=\\left[1,...,80\\right]\\right]", color: "blue" },
-        { id: "half", latex: "y=0.5", color: "black", lineStyle: "DASHED" },
+        { id: "half", latex: "y=0.5\\left\\{0\\le x\\le82\\right\\}", color: "black", lineStyle: "DASHED" },
         { id: "m", latex: "m=23", slider: { min: 1, max: 80, step: 1 } },
         { id: "P", latex: "\\left(m,1-\\prod_{k=0}^{m-1}\\frac{365-k}{365}\\right)", color: "red", label: "group of ${m}", showLabel: true },
         { id: "naive", latex: "y=\\frac{x}{365}\\left\\{0\\le x\\le80\\right\\}", color: "orange", lineStyle: "DOTTED", hidden: true },

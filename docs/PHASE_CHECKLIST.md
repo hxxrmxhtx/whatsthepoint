@@ -79,18 +79,20 @@ Also added: MCR3U Enriched **Radical Equations & Extraneous Roots** *(migrated)*
 
 New widgets in Batch E (5): Limit Explorer (hole / jump / asymptote / infinity / sin x ÷ x), Slope Tracer (trace / guess the derivative), Optimization Studio (biggest box / cheapest pipeline), Motion Lab (car / ball / spring with s-v-a graphs and animation), Vector Product Lab (dot product work / cross product torque). Reused Rate of Change Lab from Batch D.
 
-## MDM4U — Grade 12 (4 topics)
+## MDM4U — Grade 12 (40 topics) ✅ Phase 2 Batch F complete
 
 | Unit | Status | Topic Boxes |
 |---|---|---|
-| **1 · Counting & Combinatorics** | 🟡 2/5 | Fundamental Counting Principle & Permutations *(migrated)* (Probability Lab · Password) |
-| **2 · Probability** | 🟡 3/6 | Conditional Probability & Monty Hall (Probability Lab · Monty Hall) |
-| 3 · Data Collection | ⬜ 0/4 | — |
-| 4 · One-Variable Statistics | ⬜ 0/5 | Standard Deviation & Variance |
-| 5 · Two-Variable Statistics | ⬜ 0/6 | Linear Regression & Correlation (r) |
-| **6 · Probability Distributions** | 🟡 4/6 | Binomial → Normal Approximation (Probability Lab · Galton) · (legacy: Confidence Intervals → next) |
-| 7 · Culminating Investigation | ⬜ 0/3 | — |
-| **Enriched / AP Stats** | 🟡 1/7 | Monte Carlo Simulation *(Enriched)* (Seeing Theory) |
+| **1 · Counting & Combinatorics** | ✅ 6 boxes / 5 expectations | Counting Principle & Permutations *(migrated)* (Probability Lab · Password) · Identical Items & Restrictions (**Counting Lab · Anagrams**) · Combinations (**Counting Lab · Lottery**) · Pascal's Triangle & Binomial Theorem (Desmos row explorer) · Counting with Constraints (**Counting Lab · Grid routes**) · Inclusion–Exclusion & Pigeonhole *(Enriched)* (Seeing Theory: Set Theory) |
+| **2 · Probability** | ✅ 6/6 | Theoretical vs Experimental, Odds & LLN (Loaded-Die Inspector · Sums) · Venn Diagrams & Addition Rule (Desmos overlap bars) · Independent & Dependent Events (Desmos with/without replacement) · Conditional Probability & Monty Hall (Probability Lab) · Probability Using Counting (Desmos birthday problem) · Expected Value & Fair Games (**Expected Value Lab · Fun-fair wheel**) |
+| **3 · Data Collection** | ✅ 5 boxes / 4 expectations | Populations & Sampling Methods (Poll-Rigging Lab) · Bias: Wording, Response & Non-Response (**Poll-Rigging Lab · new wording tab**) · Experiments vs Observational Studies (Rossman/Chance Randomizing Subjects) · Data Types & Sources (CODAP) · Misleading Graphs & Lie Factor (Chart Truth Lab) |
+| **4 · One-Variable Statistics** | ✅ 5/5 | Central Tendency & Weighted Mean (Mean vs Median Lab) · Standard Deviation & Variance *(migrated)* (**Spread Lab · Deviation**) · Histograms, Box Plots & Percentiles (**Spread Lab · Box plot**) · z-Scores (**Normal Lab · Compare**) · Shape & Skewness (Desmos skew stretcher) |
+| **5 · Two-Variable Statistics** | ✅ 5 boxes / 6 expectations | Scatter Plots & r (**Regression Lab · Guess r**) · Least-Squares Regression *(migrated: Linear Regression & Correlation)* (**Regression Lab · Fit**) · Residuals & Model Checking (**Regression Lab · Car data**) · Correlation vs Causation & Extrapolation (Gapminder) · Non-Linear Regression (Desmos line vs exponential) |
+| **6 · Probability Distributions** | ✅ 5/6 | Discrete Distributions & E(X) (Desmos build-a-distribution) · Binomial → Normal (Probability Lab · Galton) · Hypergeometric & Geometric (Desmos waiting time) · Normal Distribution & 68–95–99.7 (**Normal Lab · Area**) · Confidence Intervals & Margin of Error *(migrated)* (**Normal Lab · CI machine**) |
+| **7 · Culminating Investigation** | ✅ 2 boxes / 3 expectations | Planning an Investigation (Our World in Data) · Data Tools & Communicating Results (CODAP) |
+| Enriched / AP Stats | 🟡 6/7 | Sampling Distributions & CLT (**Normal Lab · CLT**) · Hypothesis Testing & p-Values (Rossman/Chance One Proportion) · Chi-Square Tests (Loaded-Die Inspector + new χ² readout) · Monte Carlo Simulation (Seeing Theory) · Markov Chains (Explained Visually) · Networks, Graph Theory & Matrices *(migrated: Matrices & Data Arrays)* (Mathigon) · *(Poisson/exponential: later)* |
+
+New widgets in Batch F (5): Counting Lab (anagrams / grid routes with closures / lottery odds), Expected Value Lab (fun-fair wheel / phone insurance), Spread Lab (standard deviation / histogram + box plot), Normal Lab (area / z-score compare / confidence intervals / Central Limit Theorem), Regression Lab (guess r / fit the line with residual plot). Upgraded: Poll-Rigging Lab (question-wording & response-bias tab), Loaded-Die Inspector (chi-square readout).
 
 ## General Foundations (0 topics, 8 strand outlines live)
 
@@ -110,5 +112,5 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 3. ~~**Batch C, MCR3U**~~ ✅ done: 35 new topics, 6 new widgets.
 4. ~~**Batch D, MHF4U**~~ ✅ done: 39 new topics (+1 MCR3U), 6 new widgets.
 5. ~~**Batch E, MCV4U**~~ ✅ done: 29 new topics, 5 new widgets.
-6. **Batch F, MDM4U:** ~25 boxes. New widget: *Misleading Y-Axis Chart Manipulator*.
+6. ~~**Batch F, MDM4U**~~ ✅ done: 36 new topics, 5 new widgets, 2 upgraded.
 7. **Batch G, General Foundations:** ~15 cross-course hubs.
