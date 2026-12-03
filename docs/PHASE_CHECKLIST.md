@@ -94,9 +94,22 @@ New widgets in Batch E (5): Limit Explorer (hole / jump / asymptote / infinity /
 
 New widgets in Batch F (5): Counting Lab (anagrams / grid routes with closures / lottery odds), Expected Value Lab (fun-fair wheel / phone insurance), Spread Lab (standard deviation / histogram + box plot), Normal Lab (area / z-score compare / confidence intervals / Central Limit Theorem), Regression Lab (guess r / fit the line with residual plot). Upgraded: Poll-Rigging Lab (question-wording & response-bias tab), Loaded-Die Inspector (chi-square readout).
 
-## General Foundations (0 topics, 8 strand outlines live)
+## General Foundations (20 topics) ✅ Phase 2 Batch G complete
 
-Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement · Calculus Tools · Data & Probability · Financial Literacy · Mathematical Processes. Legacy "General 9–12" topics are being **re-homed into their proper course units** (see the columns above) instead of living in a flat General bucket.
+Cross-course skill hubs: each one names the courses it supports and builds a skill used from Grade 9 to Grade 12.
+
+| Strand | Status | Topic Boxes |
+|---|---|---|
+| **1 · Number & Arithmetic Fluency** | ✅ 3 boxes | Why Order of Operations? (**Number Sense Lab · Viral puzzles**) · Estimation, Sig Figs & Reasonableness (**Number Sense Lab · Estimation buzzer**) · Unit Conversions & Dimensional Analysis (**Number Sense Lab · Conversion chains**) |
+| **2 · Algebra Core Skills** | ✅ 2 boxes | Rearranging Formulas (**Algebra Lab · Rearranger**) · Common Algebra Mistakes (**Algebra Lab · Myth buster**) |
+| **3 · Functions & Graphing** | ✅ 2 boxes | Four Representations (**Function Rosetta Stone**) · Choosing a Model (Desmos model matchmaker) |
+| **4 · Geometry & Measurement** | ✅ 2 boxes | Scale Factors & the Square–Cube Law (**Scale Factor Lab**) · The Triangle Thread: Pythagoras → Trig → Vectors (Triangle Lab · Cosine) |
+| **5 · Calculus Tools** | ✅ 2 boxes | Rate vs Accumulation (**Rate vs Accumulation Tank**) · Infinity, Limits & Zeno (Desmos partial sums) |
+| **6 · Data, Probability & Media** | ✅ 2 boxes | Spotting Misleading Statistics (**Media Literacy Lab · Headlines**) · Coincidence vs Skill (**Media Literacy Lab · Coin-flip gurus**) |
+| **7 · Financial Literacy** | ✅ 3 boxes | Credit Cards & Minimum Payments (**Borrowing Lab · Card payoff**) · Payday Loans, Late Fees & Rent-to-Own (**Borrowing Lab · Fee → annual rate**) · Start Early: Compounding & TFSAs (Compound Interest Lab · Early vs late) |
+| **8 · Mathematical Processes** | ✅ 4 boxes | Problem-Solving Strategies (CEMC Problem of the Week) · Conjectures & Proof (**Reasoning Lab · Conjectures**) · Error Analysis (**Reasoning Lab · Be the teacher**) · Algorithmic Thinking & Flowcharts (Blockly Games Turtle) |
+
+New widgets in Batch G (8): Number Sense Lab, Algebra Lab, Function Rosetta Stone, Scale Factor Lab, Rate vs Accumulation Tank, Media Literacy Lab, Borrowing Lab, Reasoning Lab.
 
 ---
 
@@ -113,4 +126,6 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 4. ~~**Batch D, MHF4U**~~ ✅ done: 39 new topics (+1 MCR3U), 6 new widgets.
 5. ~~**Batch E, MCV4U**~~ ✅ done: 29 new topics, 5 new widgets.
 6. ~~**Batch F, MDM4U**~~ ✅ done: 36 new topics, 5 new widgets, 2 upgraded.
-7. **Batch G, General Foundations:** ~15 cross-course hubs.
+7. ~~**Batch G, General Foundations**~~ ✅ done: 20 hub topics, 8 new widgets.
+
+**Phase 2 complete: 226 Topic Boxes across 7 courses.**
