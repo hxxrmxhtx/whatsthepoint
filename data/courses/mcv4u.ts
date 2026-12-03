@@ -1,5 +1,10 @@
 import type { Course } from "../../types/curriculum"
+import { mcv4uUnit1Topics } from "../topics/mcv4u/unit-1-limits"
+import { mcv4uUnit2Topics } from "../topics/mcv4u/unit-2-derivative-rules"
+import { mcv4uUnit3Topics } from "../topics/mcv4u/unit-3-applications"
 import { mcv4uUnit4Topics } from "../topics/mcv4u/unit-4-vectors"
+import { mcv4uUnit5Topics } from "../topics/mcv4u/unit-5-lines-planes"
+import { mcv4uEnrichedTopics } from "../topics/mcv4u/enriched"
 
 export const mcv4u: Course = {
   id: "mcv4u",
@@ -23,7 +28,7 @@ export const mcv4u: Course = {
         "Derivative from first principles (limit definition)",
         "Differentiability; where a derivative fails to exist",
       ],
-      topics: [],
+      topics: mcv4uUnit1Topics,
     },
     {
       id: "mcv4u-u2",
@@ -38,7 +43,7 @@ export const mcv4u: Course = {
         "Derivatives of logarithmic functions (ln x), implicit differentiation (enriched)",
         "Higher-order derivatives",
       ],
-      topics: [],
+      topics: mcv4uUnit2Topics,
     },
     {
       id: "mcv4u-u3",
@@ -54,7 +59,7 @@ export const mcv4u: Course = {
         "Related rates (basic)",
         "Motion: displacement, velocity, acceleration",
       ],
-      topics: [],
+      topics: mcv4uUnit3Topics,
     },
     {
       id: "mcv4u-u4",
@@ -85,7 +90,7 @@ export const mcv4u: Course = {
         "Distances: point to line, point to plane, line to line, parallel planes",
         "Systems of linear equations in 3 variables: geometric interpretation, elimination",
       ],
-      topics: [],
+      topics: mcv4uUnit5Topics,
     },
     {
       id: "mcv4u-enriched",
@@ -103,7 +108,7 @@ export const mcv4u: Course = {
         "Multivariable preview: partial derivatives, gradient, matrices and determinants",
         "Linear algebra preview: vector spaces, linear independence, rotation matrices",
       ],
-      topics: [],
+      topics: mcv4uEnrichedTopics,
     },
   ],
 }

@@ -109,6 +109,11 @@ export type WidgetId =
   | "wave-mixer"
   | "log-scale-lab"
   | "rate-lab"
+  | "limit-explorer"
+  | "slope-tracer"
+  | "optimization-studio"
+  | "motion-lab"
+  | "vector-product-lab"
 
 /** Per-widget configuration, strongly typed per widget id. */
 export interface WidgetConfigMap {
@@ -153,6 +158,11 @@ export interface WidgetConfigMap {
   "wave-mixer": { startTab?: "cancel" | "beats" }
   "log-scale-lab": { startTab?: "richter" | "decibel" | "ph" }
   "rate-lab": { fn?: "ball" | "money" | "tide" | "medicine"; a?: number }
+  "limit-explorer": { fn?: "hole" | "jump" | "asymptote" | "infinity" | "sinx" }
+  "slope-tracer": { startTab?: "trace" | "guess"; fn?: "square" | "cubic" | "sin" | "exp" | "ln" }
+  "optimization-studio": { startTab?: "box" | "pipeline" }
+  "motion-lab": { preset?: "car" | "ball" | "spring" }
+  "vector-product-lab": { startTab?: "dot" | "cross" }
 }
 
 export type WidgetTryItOut = {

@@ -135,6 +135,26 @@ export const WIDGETS: { [K in WidgetId]: { name: string; component: ComponentTyp
     name: "Rate of Change Lab",
     component: dynamic(() => import("./RateLab"), { ssr: false, loading: Loading }),
   },
+  "limit-explorer": {
+    name: "Limit Explorer",
+    component: dynamic(() => import("./LimitExplorer"), { ssr: false, loading: Loading }),
+  },
+  "slope-tracer": {
+    name: "Slope Tracer",
+    component: dynamic(() => import("./SlopeTracer"), { ssr: false, loading: Loading }),
+  },
+  "optimization-studio": {
+    name: "Optimization Studio",
+    component: dynamic(() => import("./OptimizationStudio"), { ssr: false, loading: Loading }),
+  },
+  "motion-lab": {
+    name: "Motion Lab",
+    component: dynamic(() => import("./MotionLab"), { ssr: false, loading: Loading }),
+  },
+  "vector-product-lab": {
+    name: "Vector Product Lab",
+    component: dynamic(() => import("./VectorProductLab"), { ssr: false, loading: Loading }),
+  },
 }
 
 export function RenderWidget<K extends WidgetId>({ id, config }: { id: K; config?: WidgetConfigMap[K] }) {
