@@ -66,16 +66,18 @@ New widgets in Batch D (6): Polynomial Zero Builder (build / mystery match with 
 
 Also added: MCR3U Enriched **Radical Equations & Extraneous Roots** *(migrated)*. Legacy "Matrices & Data Arrays" is queued for a later enriched pass.
 
-## MCV4U — Grade 12 (1 topic)
+## MCV4U — Grade 12 (30 topics) ✅ Phase 2 Batch E complete
 
-| Unit | Status | Topic Boxes / legacy |
+| Unit | Status | Topic Boxes |
 |---|---|---|
-| 1 · Rate of Change & Limits | ⬜ 0/5 | Limits to Infinity & Asymptotes |
-| 2 · Derivatives & Rules | ⬜ 0/5 | Derivatives & Marginal Rates · Chain Rule · Product & Quotient · Implicit Differentiation |
-| 3 · Applications of Derivatives | ⬜ 0/6 | Curve Sketching & Second Derivatives |
-| **4 · Vectors** | 🟡 3/6 | Vector Addition, Components & Resultants (Crosswind Sim) · (legacy: Cross Product & Torque → next) |
-| 5 · Lines & Planes in 3D | ⬜ 0/5 | — |
-| Enriched / AP | ⬜ 0/8 | Integration & Area Under a Curve |
+| **1 · Rate of Change, Limits & First Principles** | ✅ 5/5 | Secants & Tangents (**Rate Lab · Medicine**) · Limits *(migrated: Limits to Infinity & Asymptotes)* (**Limit Explorer**) · Continuity (**Limit Explorer · Jump**) · Derivative from First Principles (Desmos dots) · Differentiability (Desmos corner detector) |
+| **2 · Derivatives & Rules** | ✅ 6 boxes / 5 expectations | Power Rule & Marginal Cost *(migrated: Derivatives & Marginal Rates)* (**Slope Tracer**) · Product & Quotient *(migrated)* (Desmos checker) · Chain Rule *(migrated)* (Desmos detective) · Exponential & Trig Derivatives (**Slope Tracer · sin**) · ln & Implicit *(migrated: Implicit Differentiation)* (Desmos implicit tangent) · Higher-Order Derivatives (**Motion Lab · Ball**) |
+| **3 · Applications of Derivatives** | ✅ 6/6 | Critical Points & Extrema (Desmos sign detective) · Concavity & 2nd Derivative Test *(migrated: Curve Sketching & Second Derivatives)* (Desmos colour map) · Curve Sketching (Desmos checker) · Optimization (**Optimization Studio**) · Related Rates (Desmos ladder) · Motion (**Motion Lab · Car**) |
+| **4 · Vectors** | ✅ 4 boxes / 6 expectations | Addition, Components & Resultants (Crosswind Sim) · Dot Product & Work (**Vector Product Lab · Dot**) · Cross Product & Torque *(migrated)* (**Vector Product Lab · Cross**) · Properties & Triple Product (GeoGebra 3D) |
+| **5 · Lines & Planes in 3D** | ✅ 5/5 | Equations of Lines (GeoGebra 3D) · Equations of Planes (GeoGebra 3D) · Intersections (GeoGebra 3D) · Distances (Desmos 2D shortest distance) · Systems in 3 Variables (GeoGebra 3D) |
+| Enriched / AP | 🟡 4/8 | Riemann Sums & FTC *(migrated: Integration & Area Under a Curve)* (Desmos rectangles) · Differential Equations & Slope Fields (Desmos) · Linearization, L'Hôpital & MVT (Desmos) · Taylor Series (Desmos) · *(integration techniques, applications of integrals, multivariable, linear algebra: later)* |
+
+New widgets in Batch E (5): Limit Explorer (hole / jump / asymptote / infinity / sin x ÷ x), Slope Tracer (trace / guess the derivative), Optimization Studio (biggest box / cheapest pipeline), Motion Lab (car / ball / spring with s-v-a graphs and animation), Vector Product Lab (dot product work / cross product torque). Reused Rate of Change Lab from Batch D.
 
 ## MDM4U — Grade 12 (4 topics)
 
@@ -107,6 +109,6 @@ Number Fluency · Algebra Core · Functions & Graphing · Geometry & Measurement
 2. ~~**Batch B, MPM2D finish**~~ ✅ done: 18 new topics, 4 new widgets.
 3. ~~**Batch C, MCR3U**~~ ✅ done: 35 new topics, 6 new widgets.
 4. ~~**Batch D, MHF4U**~~ ✅ done: 39 new topics (+1 MCR3U), 6 new widgets.
-5. **Batch E, MCV4U:** ~27 boxes. New widgets: *Secant → Tangent Slope Lab*, *Box-Volume Optimizer*.
+5. ~~**Batch E, MCV4U**~~ ✅ done: 29 new topics, 5 new widgets.
 6. **Batch F, MDM4U:** ~25 boxes. New widget: *Misleading Y-Axis Chart Manipulator*.
 7. **Batch G, General Foundations:** ~15 cross-course hubs.
