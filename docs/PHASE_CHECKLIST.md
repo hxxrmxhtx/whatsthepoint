@@ -129,3 +129,11 @@ New widgets in Batch G (8): Number Sense Lab, Algebra Lab, Function Rosetta Ston
 7. ~~**Batch G, General Foundations**~~ ✅ done: 20 hub topics, 8 new widgets.
 
 **Phase 2 complete: 226 Topic Boxes across 7 courses.**
+
+## Full-site QA pass (Dec 2026) ✅
+Checked as a user: home, 7 course pages and all 226 topic boxes, in light and dark mode, desktop and 390 px mobile.
+- **Desmos:** all 92 graphs loaded in a live calculator and checked for expression errors and framing. Fixed 5 broken graphs (unsupported `segment`, `\min`/`\max` subscripts, unparenthesised `sin x cos x`, `±` points, a 3-coordinate point) and 13 graphs where a slider named `r` made Desmos draw a stray polar circle (renamed to `R`, text updated).
+- **Mobile:** formula cards overflowed on 128 pages at 390 px; fixed with `min-w-0`. Now 0 of 234 pages scroll sideways.
+- **Contrast (axe WCAG AA):** darkened the light-mode warning/success/“Why” orange and MCV4U colour, plus faded labels in Zero Builder and the Galton board. Now 0 failures.
+- **Text:** `*single-asterisk*` emphasis now renders as italics instead of literal asterisks.
+- No KaTeX render errors, page errors, or widgets stuck loading.

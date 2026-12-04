@@ -172,7 +172,7 @@ export const mpm2dUnit4Topics: Topic[] = [
         { id: "k", latex: "k=a\\left(h-R\\right)\\left(h-s\\right)" },
         { id: "V", latex: "\\left(h,k\\right)", color: "purple", label: "vertex", showLabel: true },
         { id: "B", latex: "B=-a\\left(R+s\\right)" },
-        { id: "C", latex: "C=ars" },
+        { id: "C", latex: "C=aRs" },
         { id: "Y", latex: "\\left(0,C\\right)", color: "green", label: "y-intercept", showLabel: true },
       ],
       bounds: { left: -5, right: 45, bottom: -6, top: 26 },

@@ -86,7 +86,7 @@ export const mhf4uUnit5Topics: Topic[] = [
         { id: "P", latex: "P=1000", slider: { min: 100, max: 5000, step: 100 } },
         { id: "R", latex: "R=0.05", slider: { min: 0.01, max: 0.3, step: 0.01 } },
         { id: "ann", latex: "y=\\frac{P\\left(1+R\\right)^{x}}{1000}\\left\\{x\\ge0\\right\\}", color: "blue", hidden: true },
-        { id: "cont", latex: "y=\\frac{Pe^{rx}}{1000}\\left\\{x\\ge0\\right\\}", color: "orange", hidden: true },
+        { id: "cont", latex: "y=\\frac{Pe^{Rx}}{1000}\\left\\{x\\ge0\\right\\}", color: "orange", hidden: true },
       ],
       bounds: { left: -2, right: 52, bottom: 0, top: 4 },
     },
