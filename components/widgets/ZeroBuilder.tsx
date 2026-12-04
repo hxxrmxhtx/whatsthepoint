@@ -75,7 +75,7 @@ function Builder({
       <Slider id="zb-a" label="Leading coefficient a" value={a} min={-2} max={2} step={0.1} onChange={(v) => setA(Math.abs(v) < 0.05 ? 0.1 : Number(v.toFixed(1)))} format={fmtN} />
       <div className="grid gap-3 md:grid-cols-2">
         {zs.map((z, i) => (
-          <div key={i} className={`space-y-2 rounded-xl border border-border p-3 ${z.on ? "bg-card" : "bg-muted opacity-70"}`}>
+          <div key={i} className={`space-y-2 rounded-xl border border-border p-3 ${z.on ? "bg-card" : "bg-muted opacity-85"}`}>
             <label className="flex items-center gap-2 text-sm font-semibold text-foreground">
               <input type="checkbox" checked={z.on} onChange={(e) => upd(i, { on: e.target.checked })} className="h-4 w-4 accent-[var(--primary)]" />
               Zero {i + 1}

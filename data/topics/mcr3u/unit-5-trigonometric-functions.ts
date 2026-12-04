@@ -320,8 +320,8 @@ export const mcr3uUnit5Topics: Topic[] = [
         "Explain why matching graphs is strong evidence but not a proof.",
       ],
       expressions: [
-        { id: "L", latex: "y=\\left(\\sin x+\\cos x\\right)^{2}", color: "blue" },
-        { id: "R", latex: "y=1+2\\sin x\\cos x", color: "orange", lineStyle: "DASHED" },
+        { id: "L", latex: "y=\\left(\\sin\\left(x\\right)+\\cos\\left(x\\right)\\right)^{2}", color: "blue" },
+        { id: "R", latex: "y=1+2\\sin\\left(x\\right)\\cos\\left(x\\right)", color: "orange", lineStyle: "DASHED" },
         { id: "F", latex: "y=1", color: "red", hidden: true },
       ],
       bounds: { left: -7, right: 7, bottom: -1, top: 3 },

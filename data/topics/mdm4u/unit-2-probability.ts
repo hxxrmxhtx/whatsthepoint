@@ -338,9 +338,9 @@ const unit2: Topic[] = [
       expressions: [
         { id: "p", latex: "p=0.625", slider: { min: 0.1, max: 0.9, step: 0.005 } },
         { id: "N", latex: "N=\\left[2,...,60\\right]" },
-        { id: "r", latex: "r=\\operatorname{round}\\left(pN\\right)" },
-        { id: "with", latex: "\\left(N,\\left(\\frac{r}{N}\\right)^{2}\\right)", color: "red" },
-        { id: "without", latex: "\\left(N,\\frac{r\\left(r-1\\right)}{N\\left(N-1\\right)}\\right)", color: "blue" },
+        { id: "R", latex: "R=\\operatorname{round}\\left(pN\\right)" },
+        { id: "with", latex: "\\left(N,\\left(\\frac{R}{N}\\right)^{2}\\right)", color: "red" },
+        { id: "without", latex: "\\left(N,\\frac{R\\left(R-1\\right)}{N\\left(N-1\\right)}\\right)", color: "blue" },
         { id: "lim", latex: "y=p^{2}", color: "black", lineStyle: "DASHED" },
       ],
       bounds: { left: 0, right: 62, bottom: 0, top: 1 },

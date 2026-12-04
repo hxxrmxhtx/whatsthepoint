@@ -28,11 +28,11 @@
   --primary-soft: #e7f8f0;
 
   --danger: #b91c1c;
-  --success: #047857;
-  --warning: #b45309;
+  --success: #03694c;
+  --warning: #9a4407;
 
   /* Six section accents (text-safe on card) */
-  --sec-why: #b45309;
+  --sec-why: #9a4407;
   --sec-core: #0369a1;
   --sec-life: #be123c;
   --sec-career: #6d28d9;
@@ -44,7 +44,7 @@
   --c-mpm2d: #0369a1;
   --c-mcr3u: #6d28d9;
   --c-mhf4u: #be123c;
-  --c-mcv4u: #b45309;
+  --c-mcv4u: #9a4407;
   --c-mdm4u: #4338ca;
   --c-general: #334155;
 

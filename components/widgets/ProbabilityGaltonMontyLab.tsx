@@ -386,7 +386,7 @@ function Password() {
                   on[s.key] ? "border-primary bg-primary-soft text-primary" : "border-border bg-card text-muted-foreground",
                 )}
               >
-                {s.label} <span className="text-xs opacity-70">({s.size})</span>
+                {s.label} <span className="text-xs font-normal">({s.size})</span>
               </button>
             ))}
           </div>

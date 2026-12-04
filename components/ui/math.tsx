@@ -26,7 +26,7 @@ export function Tex({ latex, block = false, className }: { latex: string; block?
  * **double asterisks** produce bold emphasis.
  */
 export function RichText({ text, className }: { text: string; className?: string }) {
-  const parts = text.split(/(⟦[^⟧]+⟧|\*\*[^*]+\*\*)/g)
+  const parts = text.split(/(⟦[^⟧]+⟧|\*\*[^*]+\*\*|(?<![\w*])\*[A-Za-z][^*\n]*?[A-Za-z]\*(?![\w*]))/g)
   return (
     <span className={cn(className)}>
       {parts.map((p, i) => {
@@ -39,6 +39,9 @@ export function RichText({ text, className }: { text: string; className?: string
               {p.slice(2, -2)}
             </strong>
           )
+        }
+        if (/^\*[A-Za-z][^*]*[A-Za-z]\*$/.test(p)) {
+          return <em key={i}>{p.slice(1, -1)}</em>
         }
         return <Fragment key={i}>{p}</Fragment>
       })}

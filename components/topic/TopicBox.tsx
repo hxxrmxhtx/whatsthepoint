@@ -75,7 +75,7 @@ export function TopicBox({ ctx }: { ctx: TopicContext }) {
             </p>
             <div className="grid gap-3 md:grid-cols-2">
               {t.coreMath.formulas.map((f) => (
-                <div key={f.label} className="tint rounded-xl border p-4">
+                <div key={f.label} className="tint min-w-0 rounded-xl border p-4">
                   <p className="text-xs font-bold uppercase tracking-wider text-sec-core">{f.label}</p>
                   <Tex latex={f.latex} block className="mt-2 text-foreground" />
                   {f.note && <p className="mt-1 text-sm text-muted-foreground">{f.note}</p>}
