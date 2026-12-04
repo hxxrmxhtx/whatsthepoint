@@ -247,7 +247,7 @@ export const mdm4uUnit1Topics: Topic[] = [
       challenges: [
         "Compare Lotto 6/49 with Lotto Max. How many times harder is the Lotto Max jackpot?",
         "Switch to “order matters”. Explain why P(49, 6) ÷ C(49, 6) is exactly 720.",
-        "Keep n = 49 and change r from 6 to 43. Why do you get the same number of combinations?",
+        "Set n = 10 and compare r = 3 with r = 7. Why do you get the same number of combinations? (Choosing 3 to keep is the same as choosing 7 to leave out.)",
         "Design a lottery with odds close to 1 in a million. What n and r did you use?",
       ],
       config: { startTab: "lottery" },
