@@ -81,7 +81,7 @@ export const mth1wUnit5Topics: Topic[] = [
       challenges: [
         "Simple vs Compound: set $2500, 4.5%, 10 years, monthly compounding. Do the totals match the worked solution?",
         "Start Early vs Late: find the lowest annual return at which Priya (10 years of saving) still beats Marcus (39 years).",
-        "Credit Card Trap: with a $2500 balance at 19.99%, find the monthly payment that clears the card in under 2 years.",
+        "Credit Card Trap: with a $2500 balance at about 20% APR, find the monthly payment that clears the card in under 2 years.",
         "Back on Simple vs Compound, use the Rule of 72 at 8% and check the graph actually doubles in about 9 years.",
       ],
       config: { principal: 2500, ratePercent: 4.5, years: 10, monthlyContribution: 0, startTab: "growth" },
@@ -166,7 +166,7 @@ export const mth1wUnit5Topics: Topic[] = [
       mission: "Use the Financial Consumer Agency of Canada's free budget planner to build a realistic monthly budget for a first job or first apartment.",
       challenges: [
         "Enter Maya's numbers from Everyday Life. Does the planner show the same surplus?",
-        "Enter Sam's apartment budget. Which category does the planner say is too high?",
+        "Enter Sam's apartment budget. What share of Sam's income goes to housing (rent, utilities and tenant insurance)?",
         "Change one want and one need so that Sam saves at least 20% of income.",
         "Build your own budget for a summer job and set a saving goal with a timeline.",
       ],

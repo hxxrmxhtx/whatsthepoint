@@ -76,7 +76,7 @@ export const mdm4uUnit4Topics: Topic[] = [
       mission: "Ten people sit in a café with ordinary salaries. Change the salary of the person who walks in and watch how far the mean moves compared with the median. Then try the grade-saver tab to see how hard it is to pull a mean back up.",
       challenges: [
         "Set the newcomer's salary near the others'. How much do the mean and median change?",
-        "Make the newcomer a billionaire. Which measure still describes a typical person in the café?",
+        "Click “A billionaire walks in”. Which measure still describes a typical person in the café?",
         "In the grade-saver tab, how many 95% quizzes does it take to undo one very low mark?",
         "Explain why news reports about incomes and house prices usually use the median.",
       ],

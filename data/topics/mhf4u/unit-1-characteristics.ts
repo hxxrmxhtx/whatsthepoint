@@ -426,7 +426,7 @@ export const mhf4uUnit1Topics: Topic[] = [
       title: "Rate of Change Lab: Thrown Ball",
       mission: "Pick a point on the ball's path and shrink the gap h. Watch the secant slope settle on the instantaneous rate, then switch on the tangent to check.",
       challenges: [
-        "At t = 1, record the secant slopes for h = 1, 0.1 and 0.001. What value are they approaching?",
+        "The lab's ball follows h = −4.9t² + 20t + 2, a different throw from the worked problem. At t = 1, record the secant slopes for h = 1, 0.1 and 0.001. What value are they approaching?",
         "Find the time when the instantaneous rate is 0. What is happening to the ball then?",
         "Find a time when the ball is falling at about 10 m/s.",
         "Switch to the Investment model. Why does the rate keep growing?",

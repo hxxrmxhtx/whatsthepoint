@@ -324,7 +324,7 @@ export const mpm2dUnit5Topics: Topic[] = [
       challenges: [
         "Set the worked solution's values (20 km, 52°, 63°). Do the distances match?",
         "Find angles where both stations are exactly the same distance from the flare. What kind of triangle is that?",
-        "Make the angles add to more than 180°. What happens, and why?",
+        "Push both angles up toward 85°. What happens to the distances to the flare, and why do the two sightlines become almost parallel?",
         "Predict, before checking: if you increase the angle at A only, which distance changes more?",
       ],
       config: { startTab: "sine" },

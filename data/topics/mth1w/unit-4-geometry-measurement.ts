@@ -78,13 +78,13 @@ export const mth1wUnit4Topics: Topic[] = [
       mode: "curated-activity",
       provider: "GeoGebra",
       title: "Parallel Lines & Related Angles",
-      url: "https://geogebra.org/m/qSbwVVXd",
-      mission: "Drag the transversal and the parallel lines in GeoGebra and discover which angle pairs stay equal and which always add to 180°.",
+      url: "https://www.geogebra.org/m/SWWa3qyD",
+      mission: "Tick one angle-pair box at a time, then drag the green points to change the angles. Find out which pairs always stay equal and which always add to 180°.",
       challenges: [
-        "Rotate the transversal slowly. Which pairs of angles stay equal no matter what?",
-        "Find two angles that always add to 180°. Name the relationship (co-interior or supplementary).",
-        "Break the parallel lines so they're no longer parallel. Which relationships stop working?",
-        "Predict all 8 angles when one angle is 73°, then check in the applet.",
+        "Tick Show Corresponding Angles and drag the green points. Do the red and blue angles stay equal? Which letter pattern (Z, F or C) do they make?",
+        "Tick Show Alternate Interior Angles. Are they equal or supplementary? Check that they form a Z.",
+        "Tick Show Same-Side Interior Angles (the co-interior angles from The Core Math). What do the two angles always add to?",
+        "Drag until one angle reads about 73°. Predict all 8 angles at the two crossings, then tick each pair to check.",
       ],
       timeEstimate: "10–15 min",
     },
@@ -223,7 +223,7 @@ export const mth1wUnit4Topics: Topic[] = [
     civilian: {
       title: "Sodding the backyard",
       scenario:
-        "A backyard is a 15 m × 12 m rectangle with a 5 m × 4 m patio in one corner, plus a round above-ground pool with a 2 m radius. Sod covers ⟦180 - 20 - \\pi(2)^2 \\approx 147.4⟧ m². With 10% extra for cutting, buy ⟦147.4 \\times 1.1 \\approx 162.2⟧, so 163 m² at $4.50/m² = $733.50. The fence around the L-shaped yard is still 54 m: cutting the corner moves two edges inward without changing their total length.",
+        "A backyard is a 15 m × 12 m rectangle with a 5 m × 4 m patio in one corner, plus a round above-ground pool with a 2 m radius. Sod covers ⟦180 - 20 - \\pi(2)^2 \\approx 147.4⟧ m². With 10% extra for cutting, buy ⟦147.4 \\times 1.1 \\approx 162.2⟧, so 163 m² at $4.50/m² = $733.50. The fence around the yard is still 2(15) + 2(12) = 54 m: the patio and pool change how much sod you need, not the length of the boundary.",
       figures: [
         { label: "Sod area", value: "≈ 147.4 m²" },
         { label: "Sod cost (+10%)", value: "$733.50" },
@@ -432,7 +432,7 @@ export const mth1wUnit4Topics: Topic[] = [
         "Find where the blue line crosses the dashed line y = x. What temperature is the same in both scales?",
         "Find where the shortcut and the exact rule agree exactly. What Celsius temperature is it?",
         "For which Celsius temperatures is the shortcut off by more than 5 °F? Use the graph to estimate.",
-        "Adjust a and b to invent a better shortcut that's within 2 °F from −20 °C to 35 °C.",
+        "Keep a = 2 (easy to double in your head) and change only b. Which b keeps the shortcut within 3 °F for every temperature from 0 °C to 30 °C?",
       ],
       expressions: [
         { id: "exact", latex: "y=1.8x+32", color: "blue", label: "exact", showLabel: true },

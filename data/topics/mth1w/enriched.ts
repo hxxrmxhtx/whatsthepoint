@@ -80,7 +80,7 @@ export const mth1wEnrichedTopics: Topic[] = [
       mission: "Use the Sieve of Eratosthenes to find every prime up to 120, test Goldbach's famous unsolved conjecture, and find GCFs and LCMs from prime factorizations.",
       challenges: [
         "Complete the sieve. Which is the last prime whose multiples you need to cross out, and why?",
-        "Try to break Goldbach's conjecture with any even number up to 1000. Which even number has the fewest prime pairs?",
+        "Try to break Goldbach's conjecture with even numbers up to 1000. Compare a multiple of 30 (like 210) with a power of 2 (like 256). Which has more prime pairs?",
         "In GCF & LCM, find two different numbers whose GCF is 12 and whose LCM is 840.",
         "Find two numbers less than 100 whose LCM is exactly their product. What do they have in common?",
       ],

@@ -139,16 +139,16 @@ export const mpm2dUnit2Topics: Topic[] = [
     ],
     mathInAction: {
       problem:
-        "A cell tower must be installed exactly halfway between Town A at ⟦(-4, 7)⟧ and Town B at ⟦(6, -1)⟧ on a regional map (1 unit = 1 km). (a) Find the tower's coordinates. (b) Find the distance from the tower to each town. (c) A third town, C, will sit so that the tower is also the midpoint of segment AC. Where is C?",
-      parts: ["Tower location", "Distance to each town", "Location of Town C"],
+        "A cell tower must be installed exactly halfway between Town A at ⟦(-4, 7)⟧ and Town B at ⟦(6, -1)⟧ on a regional map (1 unit = 1 km). (a) Find the tower's coordinates. (b) Find the distance from the tower to each town. (c) A road from a fire hall at F(−2, 9) runs straight through the tower and continues the same distance to a depot G, so the tower is the midpoint of FG. Where is G?",
+      parts: ["Tower location", "Distance to each town", "Location of the depot G"],
       steps: [
         { text: "Average the coordinates.", latex: tex`M = \left(\frac{-4 + 6}{2},\ \frac{7 + (-1)}{2}\right) = (1, 3)` },
         { text: "Distance from M to A.", latex: tex`d = \sqrt{(1 - (-4))^2 + (3 - 7)^2} = \sqrt{25 + 16} = \sqrt{41} \approx 6.4\ \text{km}` },
         { text: "By symmetry MB is also ⟦\\sqrt{41}⟧. Check: ⟦\\sqrt{(6-1)^2 + (-1-3)^2} = \\sqrt{41}⟧ ✔." },
-        { text: "For C, use the missing-endpoint formula with A and M.", latex: tex`x_C = 2(1) - (-4) = 6,\qquad y_C = 2(3) - 7 = -1` },
-        { text: "C lands at (6, −1), which is Town B itself. That makes sense: a segment has only one point on the far side at that distance." },
+        { text: "For G, use the missing-endpoint formula with F and M.", latex: tex`x_G = 2(1) - (-2) = 4,\qquad y_G = 2(3) - 9 = -3` },
+        { text: "Check: the midpoint of F(−2, 9) and G(4, −3) is ⟦\\left(\\tfrac{-2 + 4}{2}, \\tfrac{9 + (-3)}{2}\\right) = (1, 3)⟧ ✔, the tower." },
       ],
-      answer: "(a) Tower at **(1, 3)**; (b) **√41 ≈ 6.4 km** to each town; (c) C = **(6, −1)**, the same location as Town B.",
+      answer: "(a) Tower at **(1, 3)**; (b) **√41 ≈ 6.4 km** to each town; (c) the depot is at **G(4, −3)**.",
     },
     tryItOut: {
       mode: "interactive-widget",

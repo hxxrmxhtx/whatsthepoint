@@ -137,3 +137,11 @@ Checked as a user: home, 7 course pages and all 226 topic boxes, in light and da
 - **Contrast (axe WCAG AA):** darkened the light-mode warning/success/“Why” orange and MCV4U colour, plus faded labels in Zero Builder and the Galton board. Now 0 failures.
 - **Text:** `*single-asterisk*` emphasis now renders as italics instead of literal asterisks.
 - No KaTeX render errors, page errors, or widgets stuck loading.
+
+## Teacher content & activity review (Dec 2026) ✅
+Read every topic box as a teacher: hooks, Core Math, Everyday Life numbers, worked problems and answers, and every Try It Out mission and challenge. Re-computed the worked answers, and checked each challenge against the activity's real controls (slider ranges, tabs, presets, buttons) so every task is doable.
+- **Wrong numbers fixed:** Priya-vs-Marcus total (MCR3U annuities said $282k, really ≈ $263k: 39 years of growth, not 40); an unverified payday-loan comparison replaced with a computed figure; pendulum "ticks every 2 s" corrected.
+- **Answers that said "see above":** piecewise rule, parent-function domains/ranges and the adjacency matrix now state the answer in full.
+- **Weak or silly tasks rewritten:** a midpoint question whose answer was just Town B; a Goldbach task whose answer was "4"; a trivial °C/°F shortcut task; a "steepest" question whose answer was t = 0; a revenue maximum at a negative time.
+- **Impossible activity steps fixed (17):** challenges asked for values the sliders can't reach (19.99% APR, 4.2%, r = 43, angles over 180° or 160°, caffeine before noon, k = 120π, 15-year gurus) or features an activity doesn't have (breaking the parallel lines, the broken Markov playground, an untrackable crosswind). Each was reworded to work with the real controls, and one Desmos slider range was widened.
+- **External activities:** the GeoGebra angles link pointed to a book's table of contents; it now opens the right applet. The Markov chains, FCAC budget planner, CEMC, Rossman/Chance, Mathigon, Seeing Theory, CODAP and Blockly links were opened and checked.

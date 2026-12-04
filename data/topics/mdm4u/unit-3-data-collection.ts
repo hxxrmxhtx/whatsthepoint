@@ -364,7 +364,7 @@ export const mdm4uUnit3Topics: Topic[] = [
     civilian: {
       title: "The phone-plan ad",
       scenario:
-        "An ad compares network reliability: “Our network: 52% fewer dropped calls. Theirs: 48%.” Its bar chart's y-axis starts at 40, so the bars are drawn 12 and 8 units tall. Visually, our bar is 50% taller; in the data, 52 is only (52 − 48) ÷ 48 ≈ 8.3% bigger than 48. The lie factor is 50 ÷ 8.3 ≈ 6, so the picture exaggerates the advantage six times. Redrawn from 0, the bars are nearly the same height.",
+        "An ad compares network reliability scores: “Our network: 52. Theirs: 48.” Its bar chart's y-axis starts at 40, so the bars are drawn 12 and 8 units tall. Visually, our bar is 50% taller; in the data, 52 is only (52 − 48) ÷ 48 ≈ 8.3% bigger than 48. The lie factor is 50 ÷ 8.3 ≈ 6, so the picture exaggerates the advantage six times. Redrawn from 0, the bars are nearly the same height.",
       figures: [
         { label: "Visual difference", value: "50%" },
         { label: "Actual difference", value: "8.3%" },

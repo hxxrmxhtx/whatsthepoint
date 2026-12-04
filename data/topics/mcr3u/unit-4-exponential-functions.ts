@@ -244,7 +244,7 @@ export const mcr3uUnit4Topics: Topic[] = [
       mission: "Track caffeine through your evening, then switch to carbon dating and find the age of ancient samples from how much C-14 remains.",
       challenges: [
         "With a 160 mg drink at 3 p.m. and a 5-hour half-life, how much is left at 11 p.m.?",
-        "What's the latest time you could drink 160 mg and have under 25 mg left at 11 p.m.?",
+        "What's the latest time you could drink 160 mg and have under 40 mg (a quarter of the dose) left at 11 p.m.?",
         "In Carbon-14 dating, what percentage remains after 3 half-lives? How old is that sample?",
         "Find the C-14 percentage of a sample that's 30 000 years old.",
       ],
@@ -324,7 +324,7 @@ export const mcr3uUnit4Topics: Topic[] = [
       mission: "The solution of an exponential equation is where the two sides' graphs cross. Change the exponents' coefficients and check your algebra against the intersection.",
       challenges: [
         "With the defaults (8ˣ and 32ˣ⁻¹), find the intersection. Does x = 2.5 check out?",
-        "Rewrite both sides as powers of 2 in your head. Change m and n so the equation becomes 2^(3x) = 2^(4x − 2), then predict and check the solution.",
+        "Rewrite both sides as powers of 2 in your head. Keep m = 3 and change n and p so the equation becomes 2^(3x) = 2^(4x − 2), then predict and check the solution.",
         "Find values of m and n that make the curves never meet. Explain why with the exponents.",
         "What does the y-value at the intersection represent?",
       ],

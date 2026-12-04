@@ -222,7 +222,7 @@ export const mcv4uEnrichedTopics: Topic[] = [
     civilian: {
       title: "The pendulum clock",
       scenario:
-        "A pendulum's equation of motion involves sin θ, which makes it hard to solve exactly. Linearizing at θ = 0: ⟦L(\\theta) = \\sin 0 + \\cos 0\\,(\\theta - 0) = \\theta⟧. For a 0.1 rad swing (about 5.7°), sin 0.1 = 0.09983 versus 0.1: an error of only 0.17%. With this approximation, the period becomes ⟦T = 2\\pi\\sqrt{L/g}⟧: a 0.993 m pendulum ticks every 2 seconds, which is why grandfather clocks have pendulums about 1 m long.",
+        "A pendulum's equation of motion involves sin θ, which makes it hard to solve exactly. Linearizing at θ = 0: ⟦L(\\theta) = \\sin 0 + \\cos 0\\,(\\theta - 0) = \\theta⟧. For a 0.1 rad swing (about 5.7°), sin 0.1 = 0.09983 versus 0.1: an error of only 0.17%. With this approximation, the period becomes ⟦T = 2\\pi\\sqrt{L/g}⟧: a 0.993 m pendulum has a period of 2 seconds (one tick per swing, once a second), which is why grandfather clocks have pendulums about 1 m long.",
       figures: [
         { label: "Linearization", value: "sin θ ≈ θ" },
         { label: "At 0.1 rad", value: "0.09983 vs 0.1" },

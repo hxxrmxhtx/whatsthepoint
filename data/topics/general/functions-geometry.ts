@@ -155,7 +155,7 @@ export const generalFunctionsTopics: Topic[] = [
       challenges: [
         "For each dataset, click the three regression lines in the list and compare their R² values.",
         "For dataset 2, which model captures the rise and fall? What does the linear model miss?",
-        "For dataset 3, compare the linear and exponential predictions at x = 9 using the t slider.",
+        "For dataset 3, set t = 8 (week 9) and compare the linear and exponential predictions. Do they match Everyday Life?",
         "Find a dataset where two models have similar R² but very different predictions outside the data.",
       ],
       expressions: [
@@ -334,7 +334,7 @@ export const generalGeometryTopics: Topic[] = [
       challenges: [
         "Set the legs to 8 km and 5 km with a 120° turn. Do you get about 11.36 km?",
         "Set the turn angle to exactly 90°. Check the distance with the Pythagorean theorem.",
-        "What turn angle makes the distance back equal to the sum of the two legs? Why?",
+        "Push the angle between the legs to its maximum, 160°. How close is the distance back to the sum of the two legs, and what would happen at 180°?",
         "Switch to the shadow tab and explain how similar triangles and tan θ solve the same kind of problem.",
       ],
       config: { startTab: "cosine" },

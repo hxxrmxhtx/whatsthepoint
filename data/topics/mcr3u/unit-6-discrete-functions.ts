@@ -44,11 +44,11 @@ const unit6: Topic[] = [
     civilian: {
       title: "Priya vs Marcus: the early-saver showdown",
       scenario:
-        "Priya puts $100/month into a TFSA from 16 to 25 (120 payments) at 7%/yr compounded monthly, then stops: ⟦FV = 100\\left[\\tfrac{(1.005833)^{120} - 1}{0.005833}\\right] \\approx \\$17\\,308⟧. That lump sum compounds for 40 more years to ⟦\\approx \\$282\\,000⟧ by 65. Marcus starts at 26 and invests $100/month for 39 years (468 payments): ⟦FV \\approx \\$243\\,600⟧. Priya put in $12 000, Marcus $46 800, yet Priya ends up ahead.",
+        "Priya puts $100/month into a TFSA from 16 to 25 (120 payments) at 7%/yr compounded monthly, then stops: ⟦FV = 100\\left[\\tfrac{(1.005833)^{120} - 1}{0.005833}\\right] \\approx \\$17\\,308⟧. That lump sum compounds for 39 more years to ⟦\\approx \\$263\\,000⟧ by 65. Marcus starts at 26 and invests $100/month for 39 years (468 payments): ⟦FV \\approx \\$243\\,600⟧. Priya put in $12 000, Marcus $46 800, yet Priya ends up ahead.",
       figures: [
         { label: "Priya invests", value: "$12 000" },
         { label: "Marcus invests", value: "$46 800" },
-        { label: "At 65 (7%)", value: "Priya ≈ $282k · Marcus ≈ $244k" },
+        { label: "At 65 (7%)", value: "Priya ≈ $263k · Marcus ≈ $244k" },
       ],
       takeaway: "In an annuity, *when* you pay matters more than *how much* you pay. Early deposits buy the most compounding time.",
     },
@@ -78,7 +78,7 @@ const unit6: Topic[] = [
       challenges: [
         "At $100/month and 7%, record both totals at 65. Do they match the civilian scenario?",
         "Find the smallest annual return at which Priya still beats Marcus.",
-        "Switch to Simple vs Compound. Set $0 start, $375/month, 4.2%, 5 years, monthly compounding. Does it reach about $25 000 (the worked problem)?",
+        "Switch to Simple vs Compound. Set $0 start, $375/month, 4.25% (the closest setting to 4.2%), 5 years, monthly compounding. Does it reach about $25 000 (the worked problem)?",
         "Explain why the curves are geometric series, using the words 'common ratio'.",
       ],
       config: { startTab: "early-vs-late" },

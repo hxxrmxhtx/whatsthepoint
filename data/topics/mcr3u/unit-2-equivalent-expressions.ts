@@ -420,7 +420,7 @@ export const mcr3uUnit2Topics: Topic[] = [
       challenges: [
         "With the defaults (v = 6, D = 9, trip 4 h), find the current. Does it match Everyday Life?",
         "What happens to T(c) as c gets close to v? Explain using the equation.",
-        "Change the trip time to 3 h. Why is there no intersection now? What does that mean in real life?",
+        "Change the trip time to 2.5 h. Why is there no intersection now? What does that mean in real life?",
         "Find the current if a 5 km/h paddler takes 5 hours for 10 km each way.",
       ],
       expressions: [

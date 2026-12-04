@@ -413,7 +413,7 @@ export const mcr3uUnit3Topics: Topic[] = [
         "With the default arches, find both intersection points. Do they match Everyday Life?",
         "Change c₂ until the arches just touch at one point. What's c₂?",
         "Make the arches never meet. What does that mean for the discriminant?",
-        "Set a₂ = −0.1. Now both x² terms are equal. How many intersections can there be, and why?",
+        "Set a₂ = −0.1 so both x² terms are equal. The red points vanish because the formula divides by zero. How many intersections can there be now, and why? (Hint: the x² terms cancel.)",
       ],
       expressions: [
         { id: "A1", latex: "f\\left(x\\right)=-0.1x^{2}+4x", color: "blue" },

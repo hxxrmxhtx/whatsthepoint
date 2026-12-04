@@ -254,7 +254,7 @@ export const mcv4uUnit3Topics: Topic[] = [
       challenges: [
         "With D = 1 and k = 1 (the worked solution), check the max, min and inflection points.",
         "Set D = 50 and k = 4 for the medicine model, then zoom out (scroll or pinch) until the peak is in view. Is it at (2, 12.5)?",
-        "Where is the curve steepest for D = 50, k = 4? Compare with 2√3.",
+        "Where is the curve falling fastest for D = 50, k = 4? Compare with 2√3.",
         "Predict how changing k moves the peak, then test it.",
       ],
       expressions: [

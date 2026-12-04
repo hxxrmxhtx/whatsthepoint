@@ -80,7 +80,7 @@ export const mcv4uUnit4Topics: Topic[] = [
         "Point the nose due north and fly. How far east do you miss by? Check with the drift you'd predict from the components.",
         "Find the heading that lands you. Compare with α = sin⁻¹(80/400).",
         "Change the wind to blow FROM 045° (a northeast headwind). What happens to ground speed and to the correction?",
-        "Find a wind speed so strong that no heading can track due north. What does sin α > 1 mean physically?",
+        "Lower the airspeed to 150 km/h, then raise the wind above 150 km/h. Why can no heading track due north now? What does sin α > 1 mean physically?",
       ],
       config: { windSpeed: 80, windFromDeg: 270, airspeed: 400 },
     },

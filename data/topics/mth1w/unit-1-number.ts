@@ -47,7 +47,7 @@ export const mth1wUnit1Topics: Topic[] = [
     civilian: {
       title: "Splitting a group dinner bill",
       scenario:
-        "Five friends split a $118.40 bill. Two people had $14.50 appetizers that the rest didn't touch, and the group adds a 15% tip on the pre-tax $104.78 subtotal. Each person pays ⟦\\tfrac{118.40 + 0.15(104.78)}{5}⟧ before the appetizer people add their extras. If you type 118.40 + 0.15 × 104.78 ÷ 5 into a phone without brackets, it divides only the tip by 5 and shows $121.54, which is nowhere near the correct share of $26.82.",
+        "Five friends split a $118.40 bill (including HST) and add a 15% tip on the pre-tax $104.78 subtotal. Each person pays ⟦\\tfrac{118.40 + 0.15(104.78)}{5}⟧. If you type 118.40 + 0.15 × 104.78 ÷ 5 into a phone without brackets, it divides only the tip by 5 and shows $121.54, which is nowhere near the correct share of $26.82.",
       figures: [
         { label: "Bill", value: "$118.40" },
         { label: "Tip (15% of subtotal)", value: "$15.72" },

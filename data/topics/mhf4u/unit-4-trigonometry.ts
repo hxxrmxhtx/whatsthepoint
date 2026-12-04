@@ -244,7 +244,7 @@ export const mhf4uUnit4Topics: Topic[] = [
       mission: "Match the blue wave y = a sin(k(x − d)) + c to the dashed orange target. The x-axis is in radians, with grid lines every π/4.",
       challenges: [
         "Match the target. Does your equation agree with the worked solution?",
-        "Set k = 120π and zoom in on 0 ≤ x ≤ 0.05 to see the 60 Hz wall-outlet wave (set a = 170).",
+        "Set k = 4. How many complete cycles fit between x = 0 and x = 2π? Use that idea to explain why k = 120π gives 60 cycles every second for a wall outlet.",
         "What value of k gives a period of 4π?",
         "Write the target as a cosine function by changing d only.",
       ],

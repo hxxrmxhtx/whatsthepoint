@@ -123,7 +123,7 @@ export const generalFinanceTopics: Topic[] = [
     civilian: {
       title: "$300 until payday",
       scenario:
-        "You need $300 for two weeks. A payday loan at $14 per $100 costs $42. Ontario's own comparison shows a credit-card cash advance for the same two weeks at 23% costs about $6.15. If you can't repay and roll the loan over 6 times, the fees reach $252, close to the amount you borrowed. As a yearly rate, $14 per $100 for 14 days is 14% × 365 ÷ 14 = 365%.",
+        "You need $300 for two weeks. A payday loan at $14 per $100 costs $42. Borrowing the same $300 for two weeks on a credit card at 23% costs about $2.65 in interest (plus any cash-advance fee). If you can't repay and roll the loan over 6 times, the fees reach $252, close to the amount you borrowed. As a yearly rate, $14 per $100 for 14 days is 14% × 365 ÷ 14 = 365%.",
       figures: [
         { label: "Payday fee", value: "$42" },
         { label: "Card cash advance", value: "≈ $6.15" },

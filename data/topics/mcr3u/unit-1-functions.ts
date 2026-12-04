@@ -242,7 +242,7 @@ export const mcr3uUnit1Topics: Topic[] = [
         { text: "(c) Each y is 1 divided by x: doubling x halves y.", latex: tex`f(x) = \frac{1}{x},\quad D = \{x \ne 0\},\ R = \{y \ne 0\}` },
         { text: "(d) Symmetric, but growing like squares (1, 4), not like distances. First differences −3, −1, 1, 3; second differences constant.", latex: tex`f(x) = x^2,\quad D = \mathbb{R},\ R = [0, \infty)` },
       ],
-      answer: "(a) **√x**. (b) **|x|**. (c) **1/x**. (d) **x²**, with the domains and ranges shown in the steps.",
+      answer: "(a) **√x**: D = [0, ∞), R = [0, ∞). (b) **|x|**: D = ℝ, R = [0, ∞). (c) **1/x**: D = {x ≠ 0}, R = {y ≠ 0}. (d) **x²**: D = ℝ, R = [0, ∞).",
     },
     tryItOut: {
       mode: "desmos",
@@ -250,7 +250,7 @@ export const mcr3uUnit1Topics: Topic[] = [
       mission: "All five parent functions are here, each in its own colour. Turn them on one at a time (click the circles) and compare their shapes, key points and domains.",
       challenges: [
         "Which parents pass through both (0, 0) and (1, 1)? Which pass through (−1, 1)?",
-        "Which two parents have the same range? Which has a restricted domain?",
+        "Which three parents share the range [0, ∞)? Which two have a restricted domain?",
         "Find where √x and x² cross. Between those points, which is bigger?",
         "Which parent would you use to model a car's braking distance, and why?",
       ],
@@ -502,7 +502,7 @@ export const mcr3uUnit1Topics: Topic[] = [
         { text: "$120 is more than $60, so the usage is in the second tier.", latex: tex`60 + 0.12(x - 600) = 120 \Rightarrow x - 600 = 500 \Rightarrow x = 1100 \text{ kWh}` },
         { text: "The total bill is the sum of the energy function and a constant function.", latex: tex`T(x) = C(x) + 25` },
       ],
-      answer: "(a) See the piecewise rule above. (b) **C(450) = $45**, **C(900) = $96**. (c) **1100 kWh**. (d) **T(x) = C(x) + 25**.",
+      answer: "(a) **C(x) = 0.10x** for 0 ≤ x ≤ 600 and **C(x) = 60 + 0.12(x − 600)** for x > 600. (b) **C(450) = $45**, **C(900) = $96**. (c) **1100 kWh**. (d) **T(x) = C(x) + 25**.",
     },
     tryItOut: {
       mode: "desmos",

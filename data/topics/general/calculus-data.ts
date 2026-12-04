@@ -325,7 +325,7 @@ export const generalDataTopics: Topic[] = [
       mission: "Give a crowd of “investment gurus” coins instead of skill and run their predictions over several years. Compare the number of perfect records with what pure luck predicts.",
       challenges: [
         "Run 1000 gurus for 10 years several times. How often does at least one get a perfect record?",
-        "How many gurus do you need before a 15-year perfect record is expected?",
+        "Set 15 years. With the maximum 10 000 gurus, how many perfect records does the lab expect? How many gurus would you need for one?",
         "Describe the shape of the histogram. Which number of correct years is most common?",
         "Explain survivorship bias using what you see: who would a newspaper interview?",
       ],

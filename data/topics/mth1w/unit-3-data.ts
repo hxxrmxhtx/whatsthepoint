@@ -256,7 +256,7 @@ export const mth1wUnit3Topics: Topic[] = [
       mission: "Drop a billionaire into a café of ten ordinary salaries and watch which measure of centre panics. Then work out how many good quizzes it takes to undo one zero.",
       challenges: [
         "Before clicking, predict the new mean when the billionaire walks in. Then check.",
-        "Add one more customer. What salary would make the mean and median exactly equal (without the billionaire)?",
+        "Without the billionaire, add one more customer. What salary makes the mean and median as close as possible? (Hint: solve (502 000 + x) ÷ 11 = x.)",
         "In Grade Saver, find the smallest number of 95% quizzes that brings the mean back to at least 82%.",
         "Explain why the median of Jordan's marks barely changed when the 0 was added.",
       ],

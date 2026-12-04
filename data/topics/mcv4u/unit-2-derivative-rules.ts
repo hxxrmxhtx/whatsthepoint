@@ -156,7 +156,7 @@ export const mcv4uUnit2Topics: Topic[] = [
       challenges: [
         "At x = 1, is the slope of the blue tangent equal to the orange curve's height?",
         "Turn on the wrong rule, u′v′ (red). Does it ever match?",
-        "Edit u and v to 20 + 0.5x and 1000 − 30x. Where is revenue at its maximum?",
+        "Edit u and v to 20 + 0.5x and 1000 − 30x (price and drinks sold after x months). Read the orange curve at x = 0: is revenue rising or falling, and does it ever start rising again?",
         "Edit the product to a quotient u/v and the orange curve to the quotient rule. Do they still match?",
       ],
       expressions: [

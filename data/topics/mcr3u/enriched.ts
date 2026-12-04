@@ -427,7 +427,7 @@ export const mcr3uEnrichedTopics: Topic[] = [
       expressions: [
         { id: "r", latex: "y=\\sqrt{x+7}", color: "blue" },
         { id: "rn", latex: "y=-\\sqrt{x+7}", color: "blue", lineStyle: "DASHED" },
-        { id: "c", latex: "c=-5", slider: { min: -12, max: 5, step: 0.5 } },
+        { id: "c", latex: "c=-5", slider: { min: -12, max: 10, step: 0.5 } },
         { id: "l", latex: "y=x+c", color: "orange" },
         { id: "skid", latex: "y=\\sqrt{254\\cdot0.7x}\\left\\{x\\ge0\\right\\}", color: "green", hidden: true },
       ],
